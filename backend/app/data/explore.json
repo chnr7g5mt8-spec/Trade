@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03T21:49+00:00",
+ "generated_at": "2026-12-04T11:19+00:00",
  "universe": "US-listed companies worth over $1B (including foreign companies' US listings), Toronto-listed companies worth over C$1B, US-listed ETFs worth over $500M and coins worth over $100M",
- "stocks_rated": 2423,
- "etfs_rated": 1431,
- "canadian_rated": 269,
+ "stocks_rated": 2425,
+ "etfs_rated": 1418,
+ "canadian_rated": 268,
  "coins_rated": 203,
  "lists": [
   {
@@ -250,7 +250,7 @@
      "name": "Sandisk Corporation",
      "score": 70.0,
      "label": "Buy",
-     "category_score": 80.0,
+     "category_score": 79.8,
      "sector": "Technology",
      "industry": "Computer Hardware",
      "exchange": "NasdaqGS"
@@ -261,7 +261,7 @@
      "name": "SK hynix Inc.",
      "score": 66.0,
      "label": "Buy",
-     "category_score": 79.6,
+     "category_score": 79.7,
      "sector": "Technology",
      "industry": "Semiconductors",
      "exchange": "NasdaqGS"
@@ -272,20 +272,20 @@
      "name": "Atour Lifestyle Holdings Limited",
      "score": 77.0,
      "label": "Buy",
-     "category_score": 79.5,
+     "category_score": 79.4,
      "sector": "Consumer Cyclical",
      "industry": "Lodging",
      "exchange": "NasdaqGS"
     },
     {
-     "ticker": "TSM",
-     "symbol": "TSM",
-     "name": "Taiwan Semiconductor Manufacturing Company Limited",
-     "score": 65.0,
-     "label": "Buy",
+     "ticker": "CXW",
+     "symbol": "CXW",
+     "name": "CoreCivic, Inc.",
+     "score": 80.0,
+     "label": "Strong Buy",
      "category_score": 78.0,
-     "sector": "Technology",
-     "industry": "Semiconductors",
+     "sector": "Industrials",
+     "industry": "Security & Protection Services",
      "exchange": "NYSE"
     },
     {
@@ -294,7 +294,7 @@
      "name": "Broadcom Inc.",
      "score": 62.0,
      "label": "Hold",
-     "category_score": 77.8,
+     "category_score": 77.9,
      "sector": "Technology",
      "industry": "Semiconductors",
      "exchange": "NasdaqGS"
@@ -305,7 +305,7 @@
      "name": "Amphenol Corporation",
      "score": 69.0,
      "label": "Buy",
-     "category_score": 77.1,
+     "category_score": 77.2,
      "sector": "Technology",
      "industry": "Electronic Components",
      "exchange": "NYSE"
@@ -316,7 +316,7 @@
      "name": "Arista Networks, Inc.",
      "score": 68.0,
      "label": "Buy",
-     "category_score": 76.9,
+     "category_score": 77.0,
      "sector": "Technology",
      "industry": "Computer Hardware",
      "exchange": "NYSE"
@@ -327,7 +327,7 @@
      "name": "Micron Technology, Inc.",
      "score": 70.0,
      "label": "Buy",
-     "category_score": 76.3,
+     "category_score": 76.7,
      "sector": "Technology",
      "industry": "Semiconductors",
      "exchange": "NasdaqGS"
@@ -366,17 +366,6 @@
      "exchange": "NYSE"
     },
     {
-     "ticker": "DAVE",
-     "symbol": "DAVE",
-     "name": "Dave Inc.",
-     "score": 62.0,
-     "label": "Hold",
-     "category_score": 74.9,
-     "sector": "Technology",
-     "industry": "Software\u2014Application",
-     "exchange": "NasdaqGM"
-    },
-    {
      "ticker": "ASML",
      "symbol": "ASML",
      "name": "ASML Holding N.V.",
@@ -397,6 +386,17 @@
      "sector": "Technology",
      "industry": "Semiconductors",
      "exchange": "NasdaqGS"
+    },
+    {
+     "ticker": "DAVE",
+     "symbol": "DAVE",
+     "name": "Dave Inc.",
+     "score": 62.0,
+     "label": "Hold",
+     "category_score": 74.2,
+     "sector": "Technology",
+     "industry": "Software\u2014Application",
+     "exchange": "NasdaqGM"
     },
     {
      "ticker": "CRDO",
@@ -426,20 +426,9 @@
      "name": "Lam Research Corporation",
      "score": 58.0,
      "label": "Hold",
-     "category_score": 73.7,
+     "category_score": 73.8,
      "sector": "Technology",
      "industry": "Semiconductor Equipment & Materials",
-     "exchange": "NasdaqGS"
-    },
-    {
-     "ticker": "VEON",
-     "symbol": "VEON",
-     "name": "VEON Ltd.",
-     "score": 65.0,
-     "label": "Buy",
-     "category_score": 73.5,
-     "sector": "Communication Services",
-     "industry": "Telecom Services",
      "exchange": "NasdaqGS"
     },
     {
@@ -451,6 +440,17 @@
      "category_score": 73.5,
      "sector": "Healthcare",
      "industry": "Drug Manufacturers\u2014Specialty & Generic",
+     "exchange": "NasdaqGS"
+    },
+    {
+     "ticker": "VEON",
+     "symbol": "VEON",
+     "name": "VEON Ltd.",
+     "score": 65.0,
+     "label": "Buy",
+     "category_score": 73.5,
+     "sector": "Communication Services",
+     "industry": "Telecom Services",
      "exchange": "NasdaqGS"
     },
     {
@@ -513,7 +513,7 @@
      "name": "FTAI Aviation Ltd.",
      "score": 51.0,
      "label": "Hold",
-     "category_score": 95.3,
+     "category_score": 95.4,
      "sector": "Industrials",
      "industry": "Aerospace & Defense",
      "exchange": "NasdaqGS"
@@ -546,7 +546,7 @@
      "name": "Silicon Motion Technology Corporation",
      "score": 55.0,
      "label": "Hold",
-     "category_score": 93.9,
+     "category_score": 94.0,
      "sector": "Technology",
      "industry": "Semiconductors",
      "exchange": "NasdaqGS"
@@ -557,7 +557,7 @@
      "name": "Broadcom Inc.",
      "score": 62.0,
      "label": "Hold",
-     "category_score": 93.7,
+     "category_score": 93.8,
      "sector": "Technology",
      "industry": "Semiconductors",
      "exchange": "NasdaqGS"
@@ -568,7 +568,7 @@
      "name": "AnaptysBio, Inc.",
      "score": 46.0,
      "label": "Hold",
-     "category_score": 93.7,
+     "category_score": 93.8,
      "sector": "Healthcare",
      "industry": "Biotechnology",
      "exchange": "NasdaqGS"
@@ -579,7 +579,7 @@
      "name": "SK hynix Inc.",
      "score": 66.0,
      "label": "Buy",
-     "category_score": 93.2,
+     "category_score": 93.3,
      "sector": "Technology",
      "industry": "Semiconductors",
      "exchange": "NasdaqGS"
@@ -590,7 +590,7 @@
      "name": "Marvell Technology, Inc.",
      "score": 46.0,
      "label": "Hold",
-     "category_score": 92.7,
+     "category_score": 92.8,
      "sector": "Technology",
      "industry": "Semiconductors",
      "exchange": "NasdaqGS"
@@ -601,7 +601,7 @@
      "name": "Grab Holdings Limited",
      "score": 46.0,
      "label": "Hold",
-     "category_score": 92.6,
+     "category_score": 92.7,
      "sector": "Technology",
      "industry": "Software\u2014Application",
      "exchange": "NasdaqGS"
@@ -629,23 +629,12 @@
      "exchange": "NasdaqGS"
     },
     {
-     "ticker": "STX",
-     "symbol": "STX",
-     "name": "Seagate Technology Holdings plc",
-     "score": 53.0,
-     "label": "Hold",
-     "category_score": 92.3,
-     "sector": "Technology",
-     "industry": "Computer Hardware",
-     "exchange": "NasdaqGS"
-    },
-    {
      "ticker": "ORCL",
      "symbol": "ORCL",
      "name": "Oracle Corporation",
      "score": 49.0,
      "label": "Hold",
-     "category_score": 91.7,
+     "category_score": 91.8,
      "sector": "Technology",
      "industry": "Software\u2014Infrastructure",
      "exchange": "NYSE"
@@ -667,7 +656,7 @@
      "name": "Advanced Micro Devices, Inc.",
      "score": 53.0,
      "label": "Hold",
-     "category_score": 91.4,
+     "category_score": 91.5,
      "sector": "Technology",
      "industry": "Semiconductors",
      "exchange": "NasdaqGS"
@@ -692,6 +681,17 @@
      "category_score": 91.3,
      "sector": "Technology",
      "industry": "Semiconductors",
+     "exchange": "NasdaqGS"
+    },
+    {
+     "ticker": "STX",
+     "symbol": "STX",
+     "name": "Seagate Technology Holdings plc",
+     "score": 53.0,
+     "label": "Hold",
+     "category_score": 91.3,
+     "sector": "Technology",
+     "industry": "Computer Hardware",
      "exchange": "NasdaqGS"
     }
    ]
@@ -1680,6 +1680,17 @@
      "exchange": "NYSE"
     },
     {
+     "ticker": "DSGR",
+     "symbol": "DSGR",
+     "name": "Distribution Solutions Group, Inc.",
+     "score": 50.0,
+     "label": "Hold",
+     "category_score": 100.0,
+     "sector": "Industrials",
+     "industry": "Industrial Distribution",
+     "exchange": "NasdaqGS"
+    },
+    {
      "ticker": "CHCO",
      "symbol": "CHCO",
      "name": "City Holding Company",
@@ -1831,17 +1842,6 @@
      "category_score": 96.1,
      "sector": "Utilities",
      "industry": "Utilities\u2014Regulated Gas",
-     "exchange": "NYSE"
-    },
-    {
-     "ticker": "AWR",
-     "symbol": "AWR",
-     "name": "American States Water Company",
-     "score": 66.0,
-     "label": "Buy",
-     "category_score": 95.7,
-     "sector": "Utilities",
-     "industry": "Utilities\u2014Regulated Water",
      "exchange": "NYSE"
     }
    ]
@@ -2088,7 +2088,7 @@
      "ticker": "MOW40986-USD",
      "symbol": "MOW",
      "name": "MowCat",
-     "score": 86.0,
+     "score": 87.0,
      "label": "Strong Buy",
      "category_score": null,
      "sector": null,
@@ -2099,19 +2099,8 @@
      "ticker": "JST-USD",
      "symbol": "JST",
      "name": "JUST",
-     "score": 83.0,
+     "score": 82.0,
      "label": "Strong Buy",
-     "category_score": null,
-     "sector": null,
-     "industry": null,
-     "exchange": null
-    },
-    {
-     "ticker": "RITUAL-USD",
-     "symbol": "RITUAL",
-     "name": "Ritual",
-     "score": 68.0,
-     "label": "Buy",
      "category_score": null,
      "sector": null,
      "industry": null,
@@ -2121,19 +2110,8 @@
      "ticker": "TRX-USD",
      "symbol": "TRX",
      "name": "TRON",
-     "score": 68.0,
+     "score": 69.0,
      "label": "Buy",
-     "category_score": null,
-     "sector": null,
-     "industry": null,
-     "exchange": null
-    },
-    {
-     "ticker": "LEO-USD",
-     "symbol": "LEO",
-     "name": "UNUS SED LEO",
-     "score": 64.0,
-     "label": "Hold",
      "category_score": null,
      "sector": null,
      "industry": null,
@@ -2143,7 +2121,7 @@
      "ticker": "PIEVERSE-USD",
      "symbol": "PIEVERSE",
      "name": "Pieverse",
-     "score": 63.0,
+     "score": 64.0,
      "label": "Hold",
      "category_score": null,
      "sector": null,
@@ -2151,10 +2129,21 @@
      "exchange": null
     },
     {
-     "ticker": "DGAI-USD",
-     "symbol": "DGAI",
-     "name": "DGrid AI",
-     "score": 61.0,
+     "ticker": "RITUAL-USD",
+     "symbol": "RITUAL",
+     "name": "Ritual",
+     "score": 64.0,
+     "label": "Hold",
+     "category_score": null,
+     "sector": null,
+     "industry": null,
+     "exchange": null
+    },
+    {
+     "ticker": "LEO-USD",
+     "symbol": "LEO",
+     "name": "UNUS SED LEO",
+     "score": 63.0,
      "label": "Hold",
      "category_score": null,
      "sector": null,
@@ -2173,98 +2162,21 @@
      "exchange": null
     },
     {
-     "ticker": "BNB-USD",
-     "symbol": "BNB",
-     "name": "BNB",
-     "score": 60.0,
-     "label": "Hold",
-     "category_score": null,
-     "sector": null,
-     "industry": null,
-     "exchange": null
-    },
-    {
-     "ticker": "BTC-USD",
-     "symbol": "BTC",
-     "name": "Bitcoin",
-     "score": 60.0,
-     "label": "Hold",
-     "category_score": null,
-     "sector": null,
-     "industry": null,
-     "exchange": null
-    },
-    {
      "ticker": "WFI-USD",
      "symbol": "WFI",
      "name": "WeFi",
+     "score": 61.0,
+     "label": "Hold",
+     "category_score": null,
+     "sector": null,
+     "industry": null,
+     "exchange": null
+    },
+    {
+     "ticker": "ALGO-USD",
+     "symbol": "ALGO",
+     "name": "Algorand",
      "score": 60.0,
-     "label": "Hold",
-     "category_score": null,
-     "sector": null,
-     "industry": null,
-     "exchange": null
-    },
-    {
-     "ticker": "DRV35014-USD",
-     "symbol": "DRV",
-     "name": "Derive",
-     "score": 59.0,
-     "label": "Hold",
-     "category_score": null,
-     "sector": null,
-     "industry": null,
-     "exchange": null
-    },
-    {
-     "ticker": "HYPE32196-USD",
-     "symbol": "HYPE",
-     "name": "Hyperliquid",
-     "score": 58.0,
-     "label": "Hold",
-     "category_score": null,
-     "sector": null,
-     "industry": null,
-     "exchange": null
-    },
-    {
-     "ticker": "NEAR-USD",
-     "symbol": "NEAR",
-     "name": "NEAR Protocol",
-     "score": 58.0,
-     "label": "Hold",
-     "category_score": null,
-     "sector": null,
-     "industry": null,
-     "exchange": null
-    },
-    {
-     "ticker": "ZEC-USD",
-     "symbol": "ZEC",
-     "name": "Zcash",
-     "score": 58.0,
-     "label": "Hold",
-     "category_score": null,
-     "sector": null,
-     "industry": null,
-     "exchange": null
-    },
-    {
-     "ticker": "BDX-USD",
-     "symbol": "BDX",
-     "name": "Beldex",
-     "score": 57.0,
-     "label": "Hold",
-     "category_score": null,
-     "sector": null,
-     "industry": null,
-     "exchange": null
-    },
-    {
-     "ticker": "CAP40531-USD",
-     "symbol": "CAP",
-     "name": "Cap",
-     "score": 57.0,
      "label": "Hold",
      "category_score": null,
      "sector": null,
@@ -2275,7 +2187,84 @@
      "ticker": "APEPE27048-USD",
      "symbol": "APEPE",
      "name": "Ape and Pepe",
-     "score": 56.0,
+     "score": 59.0,
+     "label": "Hold",
+     "category_score": null,
+     "sector": null,
+     "industry": null,
+     "exchange": null
+    },
+    {
+     "ticker": "DGAI-USD",
+     "symbol": "DGAI",
+     "name": "DGrid AI",
+     "score": 59.0,
+     "label": "Hold",
+     "category_score": null,
+     "sector": null,
+     "industry": null,
+     "exchange": null
+    },
+    {
+     "ticker": "BNB-USD",
+     "symbol": "BNB",
+     "name": "BNB",
+     "score": 58.0,
+     "label": "Hold",
+     "category_score": null,
+     "sector": null,
+     "industry": null,
+     "exchange": null
+    },
+    {
+     "ticker": "BTC-USD",
+     "symbol": "BTC",
+     "name": "Bitcoin",
+     "score": 58.0,
+     "label": "Hold",
+     "category_score": null,
+     "sector": null,
+     "industry": null,
+     "exchange": null
+    },
+    {
+     "ticker": "DRV35014-USD",
+     "symbol": "DRV",
+     "name": "Derive",
+     "score": 57.0,
+     "label": "Hold",
+     "category_score": null,
+     "sector": null,
+     "industry": null,
+     "exchange": null
+    },
+    {
+     "ticker": "HYPE32196-USD",
+     "symbol": "HYPE",
+     "name": "Hyperliquid",
+     "score": 57.0,
+     "label": "Hold",
+     "category_score": null,
+     "sector": null,
+     "industry": null,
+     "exchange": null
+    },
+    {
+     "ticker": "ZEC-USD",
+     "symbol": "ZEC",
+     "name": "Zcash",
+     "score": 57.0,
+     "label": "Hold",
+     "category_score": null,
+     "sector": null,
+     "industry": null,
+     "exchange": null
+    },
+    {
+     "ticker": "BDX-USD",
+     "symbol": "BDX",
+     "name": "Beldex",
+     "score": 55.0,
      "label": "Hold",
      "category_score": null,
      "sector": null,
@@ -2286,7 +2275,18 @@
      "ticker": "ETH-USD",
      "symbol": "ETH",
      "name": "Ethereum",
-     "score": 56.0,
+     "score": 55.0,
+     "label": "Hold",
+     "category_score": null,
+     "sector": null,
+     "industry": null,
+     "exchange": null
+    },
+    {
+     "ticker": "NEAR-USD",
+     "symbol": "NEAR",
+     "name": "NEAR Protocol",
+     "score": 55.0,
      "label": "Hold",
      "category_score": null,
      "sector": null,
@@ -2297,7 +2297,7 @@
      "ticker": "OKB-USD",
      "symbol": "OKB",
      "name": "OKB",
-     "score": 56.0,
+     "score": 54.0,
      "label": "Hold",
      "category_score": null,
      "sector": null,
@@ -3367,6 +3367,17 @@
      "exchange": "NYSE"
     },
     {
+     "ticker": "HRB",
+     "symbol": "HRB",
+     "name": "H&R Block, Inc.",
+     "score": 69.0,
+     "label": "Buy",
+     "category_score": null,
+     "sector": "Consumer Cyclical",
+     "industry": "Personal Services",
+     "exchange": "NYSE"
+    },
+    {
      "ticker": "ALSN",
      "symbol": "ALSN",
      "name": "Allison Transmission Holdings, Inc.",
@@ -3397,17 +3408,6 @@
      "category_score": null,
      "sector": "Consumer Cyclical",
      "industry": "Apparel Manufacturing",
-     "exchange": "NYSE"
-    },
-    {
-     "ticker": "HRB",
-     "symbol": "HRB",
-     "name": "H&R Block, Inc.",
-     "score": 68.0,
-     "label": "Buy",
-     "category_score": null,
-     "sector": "Consumer Cyclical",
-     "industry": "Personal Services",
      "exchange": "NYSE"
     },
     {
@@ -3444,15 +3444,15 @@
      "exchange": "NYSE"
     },
     {
-     "ticker": "CROX",
-     "symbol": "CROX",
-     "name": "Crocs, Inc.",
+     "ticker": "CRI",
+     "symbol": "CRI",
+     "name": "Carter's, Inc.",
      "score": 66.0,
      "label": "Buy",
      "category_score": null,
      "sector": "Consumer Cyclical",
-     "industry": "Footwear & Accessories",
-     "exchange": "NasdaqGS"
+     "industry": "Apparel Retail",
+     "exchange": "NYSE"
     }
    ]
   },
@@ -3611,7 +3611,7 @@
      "ticker": "BWLP",
      "symbol": "BWLP",
      "name": "BW LPG Limited",
-     "score": 67.0,
+     "score": 68.0,
      "label": "Buy",
      "category_score": null,
      "sector": "Energy",
@@ -3794,6 +3794,17 @@
      "exchange": "NasdaqGS"
     },
     {
+     "ticker": "FNV",
+     "symbol": "FNV",
+     "name": "Franco-Nevada Corporation",
+     "score": 67.0,
+     "label": "Buy",
+     "category_score": null,
+     "sector": "Basic Materials",
+     "industry": "Gold",
+     "exchange": "NYSE"
+    },
+    {
      "ticker": "PPG",
      "symbol": "PPG",
      "name": "PPG Industries, Inc.",
@@ -3814,17 +3825,6 @@
      "sector": "Basic Materials",
      "industry": "Building Materials",
      "exchange": "NasdaqGS"
-    },
-    {
-     "ticker": "FNV",
-     "symbol": "FNV",
-     "name": "Franco-Nevada Corporation",
-     "score": 66.0,
-     "label": "Buy",
-     "category_score": null,
-     "sector": "Basic Materials",
-     "industry": "Gold",
-     "exchange": "NYSE"
     },
     {
      "ticker": "STLD",
@@ -4758,6 +4758,17 @@
      "exchange": "NYSE"
     },
     {
+     "ticker": "NWN",
+     "symbol": "NWN",
+     "name": "Northwest Natural Holding Company",
+     "score": 62.0,
+     "label": "Hold",
+     "category_score": null,
+     "sector": "Utilities",
+     "industry": "Utilities\u2014Regulated Gas",
+     "exchange": "NYSE"
+    },
+    {
      "ticker": "CIG-C",
      "symbol": "CIG-C",
      "name": "Companhia Energ\u00e9tica de Minas Gerais - CEMIG",
@@ -4777,17 +4788,6 @@
      "category_score": null,
      "sector": "Utilities",
      "industry": "Utilities\u2014Regulated Electric",
-     "exchange": "NYSE"
-    },
-    {
-     "ticker": "NWN",
-     "symbol": "NWN",
-     "name": "Northwest Natural Holding Company",
-     "score": 61.0,
-     "label": "Hold",
-     "category_score": null,
-     "sector": "Utilities",
-     "industry": "Utilities\u2014Regulated Gas",
      "exchange": "NYSE"
     },
     {
@@ -5481,6 +5481,17 @@
      "exchange": "Toronto"
     },
     {
+     "ticker": "CGI.TO",
+     "symbol": "CGI.TO",
+     "name": "Canadian General Investments Ord",
+     "score": 68.0,
+     "label": "Buy",
+     "category_score": 71.5,
+     "sector": "Financial Services",
+     "industry": "Asset Management",
+     "exchange": "Toronto"
+    },
+    {
      "ticker": "MEQ.TO",
      "symbol": "MEQ.TO",
      "name": "Mainstreet Equity Corp.",
@@ -5511,17 +5522,6 @@
      "category_score": 70.8,
      "sector": "Consumer Cyclical",
      "industry": "Specialty Retail",
-     "exchange": "Toronto"
-    },
-    {
-     "ticker": "TECK-A.TO",
-     "symbol": "TECK-A.TO",
-     "name": "Teck Resources Limited",
-     "score": 59.0,
-     "label": "Hold",
-     "category_score": 70.7,
-     "sector": "Basic Materials",
-     "industry": "Copper",
      "exchange": "Toronto"
     }
    ]
@@ -5779,9 +5779,9 @@
      "ticker": "XLE",
      "symbol": "XLE",
      "name": "State Street Energy Select Sector SPDR ETF",
-     "score": 83.0,
+     "score": 84.0,
      "label": "Strong Buy",
-     "category_score": 83.0,
+     "category_score": 84.0,
      "sector": null,
      "industry": "Equity Energy",
      "exchange": "NYSEArca"
@@ -5861,6 +5861,17 @@
      "category_score": 79.0,
      "sector": null,
      "industry": "Derivative Income",
+     "exchange": "NYSEArca"
+    },
+    {
+     "ticker": "SPDW",
+     "symbol": "SPDW",
+     "name": "State Street SPDR Portfolio Developed World ex-US ETF",
+     "score": 79.0,
+     "label": "Buy",
+     "category_score": 79.0,
+     "sector": null,
+     "industry": "Foreign Large Blend",
      "exchange": "NYSEArca"
     },
     {
@@ -5952,17 +5963,6 @@
      "exchange": "NYSEArca"
     },
     {
-     "ticker": "SPDW",
-     "symbol": "SPDW",
-     "name": "State Street SPDR Portfolio Developed World ex-US ETF",
-     "score": 78.0,
-     "label": "Buy",
-     "category_score": 78.0,
-     "sector": null,
-     "industry": "Foreign Large Blend",
-     "exchange": "NYSEArca"
-    },
-    {
      "ticker": "VTV",
      "symbol": "VTV",
      "name": "Vanguard Morningstar Value ETF",
@@ -5974,15 +5974,15 @@
      "exchange": "NYSEArca"
     },
     {
-     "ticker": "VLUE",
-     "symbol": "VLUE",
-     "name": "iShares MSCI USA Value Factor ETF",
+     "ticker": "VEA",
+     "symbol": "VEA",
+     "name": "Vanguard FTSE Developed Markets Index Fund ETF Shares",
      "score": 77.0,
      "label": "Buy",
      "category_score": 77.0,
      "sector": null,
-     "industry": "Large Value",
-     "exchange": "Cboe US"
+     "industry": "Foreign Large Blend",
+     "exchange": "NYSEArca"
     }
    ]
   },
@@ -6015,17 +6015,6 @@
      "sector": null,
      "industry": "Ultrashort Bond",
      "exchange": "NYSEArca"
-    },
-    {
-     "ticker": "IGSB",
-     "symbol": "IGSB",
-     "name": "iShares 1-5 Year Investment Grade Corporate Bond ETF",
-     "score": 82.0,
-     "label": "Strong Buy",
-     "category_score": 82.0,
-     "sector": null,
-     "industry": "Short-Term Bond",
-     "exchange": "NasdaqGM"
     },
     {
      "ticker": "PULS",
@@ -6069,6 +6058,28 @@
      "category_score": 81.0,
      "sector": null,
      "industry": "Ultrashort Bond",
+     "exchange": "Cboe US"
+    },
+    {
+     "ticker": "IGSB",
+     "symbol": "IGSB",
+     "name": "iShares 1-5 Year Investment Grade Corporate Bond ETF",
+     "score": 81.0,
+     "label": "Strong Buy",
+     "category_score": 81.0,
+     "sector": null,
+     "industry": "Short-Term Bond",
+     "exchange": "NasdaqGM"
+    },
+    {
+     "ticker": "VCRM",
+     "symbol": "VCRM",
+     "name": "Vanguard Core Tax-Exempt Bond E",
+     "score": 81.0,
+     "label": "Strong Buy",
+     "category_score": 81.0,
+     "sector": null,
+     "industry": "Muni National Long",
      "exchange": "Cboe US"
     },
     {
@@ -6127,6 +6138,39 @@
      "exchange": "NasdaqGM"
     },
     {
+     "ticker": "JBND",
+     "symbol": "JBND",
+     "name": "Jpmorgan Active Bond ETF",
+     "score": 79.0,
+     "label": "Buy",
+     "category_score": 79.0,
+     "sector": null,
+     "industry": "Intermediate Core Bond",
+     "exchange": "NYSE"
+    },
+    {
+     "ticker": "LQDH",
+     "symbol": "LQDH",
+     "name": "iShares Interest Rate Hedged Corporate Bond ETF",
+     "score": 79.0,
+     "label": "Buy",
+     "category_score": 79.0,
+     "sector": null,
+     "industry": "Ultrashort Bond",
+     "exchange": "NYSEArca"
+    },
+    {
+     "ticker": "FLRN",
+     "symbol": "FLRN",
+     "name": "State Street SPDR Bloomberg Investment Grade Floating Rate ETF",
+     "score": 78.0,
+     "label": "Buy",
+     "category_score": 78.0,
+     "sector": null,
+     "industry": "Ultrashort Bond",
+     "exchange": "NYSEArca"
+    },
+    {
      "ticker": "IEF",
      "symbol": "IEF",
      "name": "iShares 7-10 Year Treasury Bond ETF",
@@ -6138,17 +6182,6 @@
      "exchange": "NasdaqGM"
     },
     {
-     "ticker": "JBND",
-     "symbol": "JBND",
-     "name": "Jpmorgan Active Bond ETF",
-     "score": 78.0,
-     "label": "Buy",
-     "category_score": 78.0,
-     "sector": null,
-     "industry": "Intermediate Core Bond",
-     "exchange": "NYSE"
-    },
-    {
      "ticker": "JPLD",
      "symbol": "JPLD",
      "name": "J P Morgan Exchange-Traded Fund Trust - Limited Duration Bond ETF",
@@ -6157,17 +6190,6 @@
      "category_score": 78.0,
      "sector": null,
      "industry": "Short-Term Bond",
-     "exchange": "NYSEArca"
-    },
-    {
-     "ticker": "LQDH",
-     "symbol": "LQDH",
-     "name": "iShares Interest Rate Hedged Corporate Bond ETF",
-     "score": 78.0,
-     "label": "Buy",
-     "category_score": 78.0,
-     "sector": null,
-     "industry": "Ultrashort Bond",
      "exchange": "NYSEArca"
     },
     {
@@ -6191,28 +6213,6 @@
      "sector": null,
      "industry": "Short Government",
      "exchange": "NYSEArca"
-    },
-    {
-     "ticker": "SKOR",
-     "symbol": "SKOR",
-     "name": "Northern Trust Credit-Scored US Corporate Bond ETF",
-     "score": 78.0,
-     "label": "Buy",
-     "category_score": 78.0,
-     "sector": null,
-     "industry": "Corporate Bond",
-     "exchange": "NasdaqGM"
-    },
-    {
-     "ticker": "VCSH",
-     "symbol": "VCSH",
-     "name": "Vanguard Short-Term Corporate Bond Index Fund ETF Shares",
-     "score": 78.0,
-     "label": "Buy",
-     "category_score": 78.0,
-     "sector": null,
-     "industry": "Short-Term Bond",
-     "exchange": "NasdaqGM"
     }
    ]
   },
@@ -6247,6 +6247,17 @@
      "exchange": "NYSEArca"
     },
     {
+     "ticker": "SPDW",
+     "symbol": "SPDW",
+     "name": "State Street SPDR Portfolio Developed World ex-US ETF",
+     "score": 79.0,
+     "label": "Buy",
+     "category_score": 100.0,
+     "sector": null,
+     "industry": "Foreign Large Blend",
+     "exchange": "NYSEArca"
+    },
+    {
      "ticker": "SCHO",
      "symbol": "SCHO",
      "name": "Schwab Short-Term U.S. Treasury ETF",
@@ -6255,17 +6266,6 @@
      "category_score": 100.0,
      "sector": null,
      "industry": "Short Government",
-     "exchange": "NYSEArca"
-    },
-    {
-     "ticker": "SPDW",
-     "symbol": "SPDW",
-     "name": "State Street SPDR Portfolio Developed World ex-US ETF",
-     "score": 78.0,
-     "label": "Buy",
-     "category_score": 100.0,
-     "sector": null,
-     "industry": "Foreign Large Blend",
      "exchange": "NYSEArca"
     },
     {
@@ -6313,6 +6313,17 @@
      "exchange": "NasdaqGM"
     },
     {
+     "ticker": "VEA",
+     "symbol": "VEA",
+     "name": "Vanguard FTSE Developed Markets Index Fund ETF Shares",
+     "score": 77.0,
+     "label": "Buy",
+     "category_score": 100.0,
+     "sector": null,
+     "industry": "Foreign Large Blend",
+     "exchange": "NYSEArca"
+    },
+    {
      "ticker": "VTIP",
      "symbol": "VTIP",
      "name": "Vanguard Short-Term Inflation-Protected Securities Index Fund ETF Shares",
@@ -6354,17 +6365,6 @@
      "category_score": 100.0,
      "sector": null,
      "industry": "Short Government",
-     "exchange": "NYSEArca"
-    },
-    {
-     "ticker": "VEA",
-     "symbol": "VEA",
-     "name": "Vanguard FTSE Developed Markets Index Fund ETF Shares",
-     "score": 76.0,
-     "label": "Buy",
-     "category_score": 100.0,
-     "sector": null,
-     "industry": "Foreign Large Blend",
      "exchange": "NYSEArca"
     },
     {
@@ -6434,14 +6434,14 @@
      "exchange": "NYSEArca"
     },
     {
-     "ticker": "BKLC",
-     "symbol": "BKLC",
-     "name": "BNY Mellon US Large Cap Core Equity ETF",
+     "ticker": "SCHZ",
+     "symbol": "SCHZ",
+     "name": "Schwab U.S. Aggregate Bond ETF",
      "score": 74.0,
      "label": "Buy",
      "category_score": 100.0,
      "sector": null,
-     "industry": "Large Blend",
+     "industry": "Intermediate Core Bond",
      "exchange": "NYSEArca"
     }
    ]
@@ -6502,7 +6502,7 @@
      "ticker": "CHPY",
      "symbol": "CHPY",
      "name": "YieldMax Semiconductor Portfolio Option Income ETF",
-     "score": 51.0,
+     "score": 50.0,
      "label": "Hold",
      "category_score": 100.0,
      "sector": null,
@@ -6524,23 +6524,12 @@
      "ticker": "FLTW",
      "symbol": "FLTW",
      "name": "Franklin FTSE Taiwan ETF",
-     "score": 68.0,
+     "score": 67.0,
      "label": "Buy",
      "category_score": 99.6,
      "sector": null,
      "industry": "Greater China Region",
      "exchange": "NYSEArca"
-    },
-    {
-     "ticker": "PIT",
-     "symbol": "PIT",
-     "name": "VanEck Commodity Strategy ETF",
-     "score": 68.0,
-     "label": "Buy",
-     "category_score": 99.6,
-     "sector": null,
-     "industry": "Commodities Broad Basket",
-     "exchange": "Cboe US"
     },
     {
      "ticker": "SFLO",
@@ -6568,7 +6557,7 @@
      "ticker": "BNO",
      "symbol": "BNO",
      "name": "United States Brent Oil Fund, LP",
-     "score": 53.0,
+     "score": 52.0,
      "label": "Hold",
      "category_score": 99.6,
      "sector": null,
@@ -6587,17 +6576,6 @@
      "exchange": "NYSE"
     },
     {
-     "ticker": "EMEQ",
-     "symbol": "EMEQ",
-     "name": "Nomura Focused Emerging Markets Equity ETF",
-     "score": 50.0,
-     "label": "Hold",
-     "category_score": 99.6,
-     "sector": null,
-     "industry": "Diversified Emerging Mkts",
-     "exchange": "NasdaqGM"
-    },
-    {
      "ticker": "VLUE",
      "symbol": "VLUE",
      "name": "iShares MSCI USA Value Factor ETF",
@@ -6614,7 +6592,7 @@
      "name": "Freedom 100 Emerging Markets ETF",
      "score": 59.0,
      "label": "Hold",
-     "category_score": 98.4,
+     "category_score": 99.0,
      "sector": null,
      "industry": "Diversified Emerging Mkts",
      "exchange": "Cboe US"
@@ -6653,6 +6631,17 @@
      "exchange": "Cboe US"
     },
     {
+     "ticker": "XLE",
+     "symbol": "XLE",
+     "name": "State Street Energy Select Sector SPDR ETF",
+     "score": 84.0,
+     "label": "Strong Buy",
+     "category_score": 97.7,
+     "sector": null,
+     "industry": "Equity Energy",
+     "exchange": "NYSEArca"
+    },
+    {
      "ticker": "GCOW",
      "symbol": "GCOW",
      "name": "Pacer Global Cash Cows Dividend ETF",
@@ -6673,6 +6662,17 @@
      "sector": null,
      "industry": "Mid-Cap Blend",
      "exchange": "Cboe US"
+    },
+    {
+     "ticker": "PWB",
+     "symbol": "PWB",
+     "name": "Invesco Large Cap Growth ETF",
+     "score": 61.0,
+     "label": "Hold",
+     "category_score": 97.4,
+     "sector": null,
+     "industry": "Large Growth",
+     "exchange": "NYSEArca"
     }
    ]
   },
@@ -6743,7 +6743,7 @@
      "ticker": "NHYB",
      "symbol": "NHYB",
      "name": "Nuveen High Yield Corporate Bond ETF",
-     "score": 74.0,
+     "score": 73.0,
      "label": "Buy",
      "category_score": 100.0,
      "sector": null,
@@ -6839,14 +6839,14 @@
      "exchange": "Cboe US"
     },
     {
-     "ticker": "JEPI",
-     "symbol": "JEPI",
-     "name": "JPMorgan Equity Premium Income ETF",
+     "ticker": "BCI",
+     "symbol": "BCI",
+     "name": "abrdn Bloomberg All Commodity Strategy K-1 Free ETF",
      "score": 65.0,
      "label": "Buy",
      "category_score": 100.0,
      "sector": null,
-     "industry": "Derivative Income",
+     "industry": "Commodities Broad Basket",
      "exchange": "NYSEArca"
     },
     {
@@ -6861,17 +6861,6 @@
      "exchange": "NYSEArca"
     },
     {
-     "ticker": "BCI",
-     "symbol": "BCI",
-     "name": "abrdn Bloomberg All Commodity Strategy K-1 Free ETF",
-     "score": 64.0,
-     "label": "Hold",
-     "category_score": 100.0,
-     "sector": null,
-     "industry": "Commodities Broad Basket",
-     "exchange": "NYSEArca"
-    },
-    {
      "ticker": "HYBL",
      "symbol": "HYBL",
      "name": "State Street Blackstone High Income ETF",
@@ -6881,6 +6870,17 @@
      "sector": null,
      "industry": "High Yield Bond",
      "exchange": "Cboe US"
+    },
+    {
+     "ticker": "JEPI",
+     "symbol": "JEPI",
+     "name": "JPMorgan Equity Premium Income ETF",
+     "score": 64.0,
+     "label": "Hold",
+     "category_score": 100.0,
+     "sector": null,
+     "industry": "Derivative Income",
+     "exchange": "NYSEArca"
     },
     {
      "ticker": "EFAA",
@@ -7069,21 +7069,10 @@
      "exchange": "NYSEArca"
     },
     {
-     "ticker": "SGOV",
-     "symbol": "SGOV",
-     "name": "iShares 0-3 Month Treasury Bond ETF",
-     "score": 71.0,
-     "label": "Buy",
-     "category_score": 99.9,
-     "sector": null,
-     "industry": "Ultrashort Bond",
-     "exchange": "NYSE"
-    },
-    {
      "ticker": "TFLO",
      "symbol": "TFLO",
      "name": "iShares Treasury Floating Rate Bond ETF",
-     "score": 71.0,
+     "score": 72.0,
      "label": "Buy",
      "category_score": 99.9,
      "sector": null,
@@ -7094,12 +7083,23 @@
      "ticker": "MYCH",
      "symbol": "MYCH",
      "name": "State Street My2028 Corporate Bond ETF",
-     "score": 70.0,
+     "score": 71.0,
      "label": "Buy",
      "category_score": 99.9,
      "sector": null,
      "industry": "Target Maturity",
      "exchange": "NasdaqGM"
+    },
+    {
+     "ticker": "SGOV",
+     "symbol": "SGOV",
+     "name": "iShares 0-3 Month Treasury Bond ETF",
+     "score": 71.0,
+     "label": "Buy",
+     "category_score": 99.9,
+     "sector": null,
+     "industry": "Ultrashort Bond",
+     "exchange": "NYSE"
     },
     {
      "ticker": "CLIP",
@@ -7378,23 +7378,12 @@
     "category_label": "Combined score",
     "items": [
      {
-      "ticker": "TSM",
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor Manufacturing Company Limited",
-      "score": 72.0,
-      "label": "Buy",
-      "category_score": 81.5,
-      "sector": "Technology",
-      "industry": "Semiconductors",
-      "exchange": "NYSE"
-     },
-     {
       "ticker": "AVGO",
       "symbol": "AVGO",
       "name": "Broadcom Inc.",
       "score": 67.0,
       "label": "Buy",
-      "category_score": 80.3,
+      "category_score": 80.4,
       "sector": "Technology",
       "industry": "Semiconductors",
       "exchange": "NasdaqGS"
@@ -7438,7 +7427,7 @@
       "name": "Atour Lifestyle Holdings Limited",
       "score": 75.0,
       "label": "Buy",
-      "category_score": 78.5,
+      "category_score": 78.4,
       "sector": "Consumer Cyclical",
       "industry": "Lodging",
       "exchange": "NasdaqGS"
@@ -7471,9 +7460,20 @@
       "name": "Amphenol Corporation",
       "score": 70.0,
       "label": "Buy",
-      "category_score": 77.6,
+      "category_score": 77.7,
       "sector": "Technology",
       "industry": "Electronic Components",
+      "exchange": "NYSE"
+     },
+     {
+      "ticker": "FIX",
+      "symbol": "FIX",
+      "name": "Comfort Systems USA, Inc.",
+      "score": 69.0,
+      "label": "Buy",
+      "category_score": 77.3,
+      "sector": "Industrials",
+      "industry": "Engineering & Construction",
       "exchange": "NYSE"
      },
      {
@@ -7504,7 +7504,7 @@
       "name": "New Oriental Education & Technology Group Inc.",
       "score": 74.0,
       "label": "Buy",
-      "category_score": 75.8,
+      "category_score": 75.9,
       "sector": "Consumer Defensive",
       "industry": "Education & Training Services",
       "exchange": "NYSE"
@@ -7515,7 +7515,7 @@
       "name": "Oracle Corporation",
       "score": 60.0,
       "label": "Hold",
-      "category_score": 75.8,
+      "category_score": 75.9,
       "sector": "Technology",
       "industry": "Software\u2014Infrastructure",
       "exchange": "NYSE"
@@ -7532,23 +7532,12 @@
       "exchange": "NYSE"
      },
      {
-      "ticker": "OPRA",
-      "symbol": "OPRA",
-      "name": "Opera Limited",
-      "score": 66.0,
-      "label": "Buy",
-      "category_score": 75.5,
-      "sector": "Communication Services",
-      "industry": "Internet Content & Information",
-      "exchange": "NasdaqGS"
-     },
-     {
       "ticker": "NTES",
       "symbol": "NTES",
       "name": "NetEase, Inc.",
       "score": 75.0,
       "label": "Buy",
-      "category_score": 74.6,
+      "category_score": 74.7,
       "sector": "Communication Services",
       "industry": "Electronic Gaming & Multimedia",
       "exchange": "NasdaqGS"
@@ -7565,17 +7554,6 @@
       "exchange": "NYSE"
      },
      {
-      "ticker": "AGX",
-      "symbol": "AGX",
-      "name": "Argan, Inc.",
-      "score": 68.0,
-      "label": "Buy",
-      "category_score": 74.1,
-      "sector": "Industrials",
-      "industry": "Engineering & Construction",
-      "exchange": "NYSE"
-     },
-     {
       "ticker": "SBS",
       "symbol": "SBS",
       "name": "Companhia de Saneamento B\u00e1sico do Estado de S\u00e3o Paulo - SABESP",
@@ -7587,6 +7565,17 @@
       "exchange": "NYSE"
      },
      {
+      "ticker": "MU",
+      "symbol": "MU",
+      "name": "Micron Technology, Inc.",
+      "score": 64.0,
+      "label": "Hold",
+      "category_score": 73.7,
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "exchange": "NasdaqGS"
+     },
+     {
       "ticker": "GOOG",
       "symbol": "GOOG",
       "name": "Alphabet Inc.",
@@ -7596,6 +7585,17 @@
       "sector": "Communication Services",
       "industry": "Internet Content & Information",
       "exchange": "NasdaqGS"
+     },
+     {
+      "ticker": "KFY",
+      "symbol": "KFY",
+      "name": "Korn Ferry",
+      "score": 77.0,
+      "label": "Buy",
+      "category_score": 73.2,
+      "sector": "Industrials",
+      "industry": "Staffing & Employment Services",
+      "exchange": "NYSE"
      }
     ]
    },
@@ -7613,7 +7613,7 @@
       "name": "FTAI Aviation Ltd.",
       "score": 48.0,
       "label": "Hold",
-      "category_score": 95.3,
+      "category_score": 95.4,
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
       "exchange": "NasdaqGS"
@@ -7624,7 +7624,7 @@
       "name": "Silicon Motion Technology Corporation",
       "score": 60.0,
       "label": "Hold",
-      "category_score": 93.9,
+      "category_score": 94.0,
       "sector": "Technology",
       "industry": "Semiconductors",
       "exchange": "NasdaqGS"
@@ -7635,7 +7635,7 @@
       "name": "Broadcom Inc.",
       "score": 67.0,
       "label": "Buy",
-      "category_score": 93.7,
+      "category_score": 93.8,
       "sector": "Technology",
       "industry": "Semiconductors",
       "exchange": "NasdaqGS"
@@ -7646,7 +7646,7 @@
       "name": "SK hynix Inc.",
       "score": 49.0,
       "label": "Hold",
-      "category_score": 93.2,
+      "category_score": 93.3,
       "sector": "Technology",
       "industry": "Semiconductors",
       "exchange": "NasdaqGS"
@@ -7674,23 +7674,12 @@
       "exchange": "NasdaqGS"
      },
      {
-      "ticker": "STX",
-      "symbol": "STX",
-      "name": "Seagate Technology Holdings plc",
-      "score": 53.0,
-      "label": "Hold",
-      "category_score": 92.3,
-      "sector": "Technology",
-      "industry": "Computer Hardware",
-      "exchange": "NasdaqGS"
-     },
-     {
       "ticker": "ORCL",
       "symbol": "ORCL",
       "name": "Oracle Corporation",
       "score": 60.0,
       "label": "Hold",
-      "category_score": 91.7,
+      "category_score": 91.8,
       "sector": "Technology",
       "industry": "Software\u2014Infrastructure",
       "exchange": "NYSE"
@@ -7707,15 +7696,15 @@
       "exchange": "NasdaqGS"
      },
      {
-      "ticker": "TSM",
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor Manufacturing Company Limited",
-      "score": 72.0,
-      "label": "Buy",
-      "category_score": 91.0,
+      "ticker": "STX",
+      "symbol": "STX",
+      "name": "Seagate Technology Holdings plc",
+      "score": 53.0,
+      "label": "Hold",
+      "category_score": 91.3,
       "sector": "Technology",
-      "industry": "Semiconductors",
-      "exchange": "NYSE"
+      "industry": "Computer Hardware",
+      "exchange": "NasdaqGS"
      },
      {
       "ticker": "ASML",
@@ -7734,7 +7723,7 @@
       "name": "Vertiv Holdings Co",
       "score": 61.0,
       "label": "Hold",
-      "category_score": 90.5,
+      "category_score": 90.6,
       "sector": "Industrials",
       "industry": "Electrical Equipment & Parts",
       "exchange": "NYSE"
@@ -7745,7 +7734,7 @@
       "name": "Sandisk Corporation",
       "score": 51.0,
       "label": "Hold",
-      "category_score": 89.9,
+      "category_score": 89.6,
       "sector": "Technology",
       "industry": "Computer Hardware",
       "exchange": "NasdaqGS"
@@ -7756,7 +7745,7 @@
       "name": "Lam Research Corporation",
       "score": 67.0,
       "label": "Buy",
-      "category_score": 89.4,
+      "category_score": 89.5,
       "sector": "Technology",
       "industry": "Semiconductor Equipment & Materials",
       "exchange": "NasdaqGS"
@@ -7767,7 +7756,7 @@
       "name": "RLX Technology Inc.",
       "score": 49.0,
       "label": "Hold",
-      "category_score": 89.1,
+      "category_score": 89.2,
       "sector": "Consumer Defensive",
       "industry": "Tobacco",
       "exchange": "NYSE"
@@ -7800,21 +7789,10 @@
       "name": "Applied Materials, Inc.",
       "score": 72.0,
       "label": "Buy",
-      "category_score": 88.4,
+      "category_score": 88.5,
       "sector": "Technology",
       "industry": "Semiconductor Equipment & Materials",
       "exchange": "NasdaqGS"
-     },
-     {
-      "ticker": "DAVE",
-      "symbol": "DAVE",
-      "name": "Dave Inc.",
-      "score": 48.0,
-      "label": "Hold",
-      "category_score": 87.8,
-      "sector": "Technology",
-      "industry": "Software\u2014Application",
-      "exchange": "NasdaqGM"
      },
      {
       "ticker": "GLW",
@@ -7822,9 +7800,31 @@
       "name": "Corning Incorporated",
       "score": 48.0,
       "label": "Hold",
-      "category_score": 87.5,
+      "category_score": 87.6,
       "sector": "Technology",
       "industry": "Electronic Components",
+      "exchange": "NYSE"
+     },
+     {
+      "ticker": "RMBS",
+      "symbol": "RMBS",
+      "name": "Rambus Inc.",
+      "score": 47.0,
+      "label": "Hold",
+      "category_score": 87.5,
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "exchange": "NasdaqGS"
+     },
+     {
+      "ticker": "CCJ",
+      "symbol": "CCJ",
+      "name": "Cameco Corporation",
+      "score": 52.0,
+      "label": "Hold",
+      "category_score": 87.4,
+      "sector": "Energy",
+      "industry": "Uranium",
       "exchange": "NYSE"
      }
     ]
@@ -9221,7 +9221,7 @@
       "ticker": "MOW40986-USD",
       "symbol": "MOW",
       "name": "MowCat",
-      "score": 86.0,
+      "score": 87.0,
       "label": "Strong Buy",
       "category_score": null,
       "sector": null,
@@ -9232,19 +9232,8 @@
       "ticker": "JST-USD",
       "symbol": "JST",
       "name": "JUST",
-      "score": 83.0,
+      "score": 82.0,
       "label": "Strong Buy",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "RITUAL-USD",
-      "symbol": "RITUAL",
-      "name": "Ritual",
-      "score": 68.0,
-      "label": "Buy",
       "category_score": null,
       "sector": null,
       "industry": null,
@@ -9254,19 +9243,8 @@
       "ticker": "TRX-USD",
       "symbol": "TRX",
       "name": "TRON",
-      "score": 68.0,
+      "score": 69.0,
       "label": "Buy",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "LEO-USD",
-      "symbol": "LEO",
-      "name": "UNUS SED LEO",
-      "score": 64.0,
-      "label": "Hold",
       "category_score": null,
       "sector": null,
       "industry": null,
@@ -9276,7 +9254,7 @@
       "ticker": "PIEVERSE-USD",
       "symbol": "PIEVERSE",
       "name": "Pieverse",
-      "score": 63.0,
+      "score": 64.0,
       "label": "Hold",
       "category_score": null,
       "sector": null,
@@ -9284,10 +9262,21 @@
       "exchange": null
      },
      {
-      "ticker": "DGAI-USD",
-      "symbol": "DGAI",
-      "name": "DGrid AI",
-      "score": 61.0,
+      "ticker": "RITUAL-USD",
+      "symbol": "RITUAL",
+      "name": "Ritual",
+      "score": 64.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "LEO-USD",
+      "symbol": "LEO",
+      "name": "UNUS SED LEO",
+      "score": 63.0,
       "label": "Hold",
       "category_score": null,
       "sector": null,
@@ -9306,98 +9295,21 @@
       "exchange": null
      },
      {
-      "ticker": "BNB-USD",
-      "symbol": "BNB",
-      "name": "BNB",
-      "score": 60.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "BTC-USD",
-      "symbol": "BTC",
-      "name": "Bitcoin",
-      "score": 60.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
       "ticker": "WFI-USD",
       "symbol": "WFI",
       "name": "WeFi",
+      "score": 61.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "ALGO-USD",
+      "symbol": "ALGO",
+      "name": "Algorand",
       "score": 60.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "DRV35014-USD",
-      "symbol": "DRV",
-      "name": "Derive",
-      "score": 59.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "HYPE32196-USD",
-      "symbol": "HYPE",
-      "name": "Hyperliquid",
-      "score": 58.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "NEAR-USD",
-      "symbol": "NEAR",
-      "name": "NEAR Protocol",
-      "score": 58.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "ZEC-USD",
-      "symbol": "ZEC",
-      "name": "Zcash",
-      "score": 58.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "BDX-USD",
-      "symbol": "BDX",
-      "name": "Beldex",
-      "score": 57.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "CAP40531-USD",
-      "symbol": "CAP",
-      "name": "Cap",
-      "score": 57.0,
       "label": "Hold",
       "category_score": null,
       "sector": null,
@@ -9408,7 +9320,84 @@
       "ticker": "APEPE27048-USD",
       "symbol": "APEPE",
       "name": "Ape and Pepe",
-      "score": 56.0,
+      "score": 59.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "DGAI-USD",
+      "symbol": "DGAI",
+      "name": "DGrid AI",
+      "score": 59.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "BNB-USD",
+      "symbol": "BNB",
+      "name": "BNB",
+      "score": 58.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "BTC-USD",
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "score": 58.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "DRV35014-USD",
+      "symbol": "DRV",
+      "name": "Derive",
+      "score": 57.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "HYPE32196-USD",
+      "symbol": "HYPE",
+      "name": "Hyperliquid",
+      "score": 57.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "ZEC-USD",
+      "symbol": "ZEC",
+      "name": "Zcash",
+      "score": 57.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "BDX-USD",
+      "symbol": "BDX",
+      "name": "Beldex",
+      "score": 55.0,
       "label": "Hold",
       "category_score": null,
       "sector": null,
@@ -9419,7 +9408,18 @@
       "ticker": "ETH-USD",
       "symbol": "ETH",
       "name": "Ethereum",
-      "score": 56.0,
+      "score": 55.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "NEAR-USD",
+      "symbol": "NEAR",
+      "name": "NEAR Protocol",
+      "score": 55.0,
       "label": "Hold",
       "category_score": null,
       "sector": null,
@@ -9430,7 +9430,7 @@
       "ticker": "OKB-USD",
       "symbol": "OKB",
       "name": "OKB",
-      "score": 56.0,
+      "score": 54.0,
       "label": "Hold",
       "category_score": null,
       "sector": null,
@@ -10675,17 +10675,6 @@
       "exchange": "NasdaqGS"
      },
      {
-      "ticker": "BWLP",
-      "symbol": "BWLP",
-      "name": "BW LPG Limited",
-      "score": 70.0,
-      "label": "Buy",
-      "category_score": null,
-      "sector": "Energy",
-      "industry": "Oil & Gas Midstream",
-      "exchange": "NYSE"
-     },
-     {
       "ticker": "EOG",
       "symbol": "EOG",
       "name": "EOG Resources, Inc.",
@@ -10756,6 +10745,17 @@
       "symbol": "TNK",
       "name": "Teekay Tankers Ltd.",
       "score": 67.0,
+      "label": "Buy",
+      "category_score": null,
+      "sector": "Energy",
+      "industry": "Oil & Gas Midstream",
+      "exchange": "NYSE"
+     },
+     {
+      "ticker": "BWLP",
+      "symbol": "BWLP",
+      "name": "BW LPG Limited",
+      "score": 66.0,
       "label": "Buy",
       "category_score": null,
       "sector": "Energy",
@@ -11989,6 +11989,17 @@
       "exchange": "Toronto"
      },
      {
+      "ticker": "CGI.TO",
+      "symbol": "CGI.TO",
+      "name": "Canadian General Investments Ord",
+      "score": 77.0,
+      "label": "Buy",
+      "category_score": null,
+      "sector": "Financial Services",
+      "industry": "Asset Management",
+      "exchange": "Toronto"
+     },
+     {
       "ticker": "TCW.TO",
       "symbol": "TCW.TO",
       "name": "Trican Well Service Ltd.",
@@ -12000,6 +12011,17 @@
       "exchange": "Toronto"
      },
      {
+      "ticker": "FNV.TO",
+      "symbol": "FNV.TO",
+      "name": "Franco-Nevada Corporation",
+      "score": 76.0,
+      "label": "Buy",
+      "category_score": null,
+      "sector": "Basic Materials",
+      "industry": "Gold",
+      "exchange": "Toronto"
+     },
+     {
       "ticker": "CNQ.TO",
       "symbol": "CNQ.TO",
       "name": "Canadian Natural Resources Limited",
@@ -12008,17 +12030,6 @@
       "category_score": null,
       "sector": "Energy",
       "industry": "Oil & Gas E&P",
-      "exchange": "Toronto"
-     },
-     {
-      "ticker": "FNV.TO",
-      "symbol": "FNV.TO",
-      "name": "Franco-Nevada Corporation",
-      "score": 75.0,
-      "label": "Buy",
-      "category_score": null,
-      "sector": "Basic Materials",
-      "industry": "Gold",
       "exchange": "Toronto"
      },
      {
@@ -12184,17 +12195,6 @@
       "category_score": null,
       "sector": "Real Estate",
       "industry": "Real Estate Services",
-      "exchange": "Toronto"
-     },
-     {
-      "ticker": "LNF.TO",
-      "symbol": "LNF.TO",
-      "name": "Leon's Furniture Limited",
-      "score": 71.0,
-      "label": "Buy",
-      "category_score": null,
-      "sector": "Consumer Cyclical",
-      "industry": "Specialty Retail",
       "exchange": "Toronto"
      }
     ]
@@ -12603,6 +12603,17 @@
       "exchange": "Toronto"
      },
      {
+      "ticker": "CGI.TO",
+      "symbol": "CGI.TO",
+      "name": "Canadian General Investments Ord",
+      "score": 77.0,
+      "label": "Buy",
+      "category_score": 71.5,
+      "sector": "Financial Services",
+      "industry": "Asset Management",
+      "exchange": "Toronto"
+     },
+     {
       "ticker": "MEQ.TO",
       "symbol": "MEQ.TO",
       "name": "Mainstreet Equity Corp.",
@@ -12644,17 +12655,6 @@
       "category_score": 70.7,
       "sector": "Basic Materials",
       "industry": "Copper",
-      "exchange": "Toronto"
-     },
-     {
-      "ticker": "REI-UN.TO",
-      "symbol": "REI-UN.TO",
-      "name": "RioCan Real Estate Investment Trust",
-      "score": 54.0,
-      "label": "Hold",
-      "category_score": 70.6,
-      "sector": "Real Estate",
-      "industry": "REIT\u2014Retail",
       "exchange": "Toronto"
      }
     ]
@@ -12912,9 +12912,9 @@
       "ticker": "XLE",
       "symbol": "XLE",
       "name": "State Street Energy Select Sector SPDR ETF",
-      "score": 83.0,
+      "score": 84.0,
       "label": "Strong Buy",
-      "category_score": 83.0,
+      "category_score": 84.0,
       "sector": null,
       "industry": "Equity Energy",
       "exchange": "NYSEArca"
@@ -12994,6 +12994,17 @@
       "category_score": 79.0,
       "sector": null,
       "industry": "Derivative Income",
+      "exchange": "NYSEArca"
+     },
+     {
+      "ticker": "SPDW",
+      "symbol": "SPDW",
+      "name": "State Street SPDR Portfolio Developed World ex-US ETF",
+      "score": 79.0,
+      "label": "Buy",
+      "category_score": 79.0,
+      "sector": null,
+      "industry": "Foreign Large Blend",
       "exchange": "NYSEArca"
      },
      {
@@ -13085,17 +13096,6 @@
       "exchange": "NYSEArca"
      },
      {
-      "ticker": "SPDW",
-      "symbol": "SPDW",
-      "name": "State Street SPDR Portfolio Developed World ex-US ETF",
-      "score": 78.0,
-      "label": "Buy",
-      "category_score": 78.0,
-      "sector": null,
-      "industry": "Foreign Large Blend",
-      "exchange": "NYSEArca"
-     },
-     {
       "ticker": "VTV",
       "symbol": "VTV",
       "name": "Vanguard Morningstar Value ETF",
@@ -13107,15 +13107,15 @@
       "exchange": "NYSEArca"
      },
      {
-      "ticker": "VLUE",
-      "symbol": "VLUE",
-      "name": "iShares MSCI USA Value Factor ETF",
+      "ticker": "VEA",
+      "symbol": "VEA",
+      "name": "Vanguard FTSE Developed Markets Index Fund ETF Shares",
       "score": 77.0,
       "label": "Buy",
       "category_score": 77.0,
       "sector": null,
-      "industry": "Large Value",
-      "exchange": "Cboe US"
+      "industry": "Foreign Large Blend",
+      "exchange": "NYSEArca"
      }
     ]
    },
@@ -13148,17 +13148,6 @@
       "sector": null,
       "industry": "Ultrashort Bond",
       "exchange": "NYSEArca"
-     },
-     {
-      "ticker": "IGSB",
-      "symbol": "IGSB",
-      "name": "iShares 1-5 Year Investment Grade Corporate Bond ETF",
-      "score": 82.0,
-      "label": "Strong Buy",
-      "category_score": 82.0,
-      "sector": null,
-      "industry": "Short-Term Bond",
-      "exchange": "NasdaqGM"
      },
      {
       "ticker": "PULS",
@@ -13202,6 +13191,28 @@
       "category_score": 81.0,
       "sector": null,
       "industry": "Ultrashort Bond",
+      "exchange": "Cboe US"
+     },
+     {
+      "ticker": "IGSB",
+      "symbol": "IGSB",
+      "name": "iShares 1-5 Year Investment Grade Corporate Bond ETF",
+      "score": 81.0,
+      "label": "Strong Buy",
+      "category_score": 81.0,
+      "sector": null,
+      "industry": "Short-Term Bond",
+      "exchange": "NasdaqGM"
+     },
+     {
+      "ticker": "VCRM",
+      "symbol": "VCRM",
+      "name": "Vanguard Core Tax-Exempt Bond E",
+      "score": 81.0,
+      "label": "Strong Buy",
+      "category_score": 81.0,
+      "sector": null,
+      "industry": "Muni National Long",
       "exchange": "Cboe US"
      },
      {
@@ -13260,6 +13271,39 @@
       "exchange": "NasdaqGM"
      },
      {
+      "ticker": "JBND",
+      "symbol": "JBND",
+      "name": "Jpmorgan Active Bond ETF",
+      "score": 79.0,
+      "label": "Buy",
+      "category_score": 79.0,
+      "sector": null,
+      "industry": "Intermediate Core Bond",
+      "exchange": "NYSE"
+     },
+     {
+      "ticker": "LQDH",
+      "symbol": "LQDH",
+      "name": "iShares Interest Rate Hedged Corporate Bond ETF",
+      "score": 79.0,
+      "label": "Buy",
+      "category_score": 79.0,
+      "sector": null,
+      "industry": "Ultrashort Bond",
+      "exchange": "NYSEArca"
+     },
+     {
+      "ticker": "FLRN",
+      "symbol": "FLRN",
+      "name": "State Street SPDR Bloomberg Investment Grade Floating Rate ETF",
+      "score": 78.0,
+      "label": "Buy",
+      "category_score": 78.0,
+      "sector": null,
+      "industry": "Ultrashort Bond",
+      "exchange": "NYSEArca"
+     },
+     {
       "ticker": "IEF",
       "symbol": "IEF",
       "name": "iShares 7-10 Year Treasury Bond ETF",
@@ -13271,17 +13315,6 @@
       "exchange": "NasdaqGM"
      },
      {
-      "ticker": "JBND",
-      "symbol": "JBND",
-      "name": "Jpmorgan Active Bond ETF",
-      "score": 78.0,
-      "label": "Buy",
-      "category_score": 78.0,
-      "sector": null,
-      "industry": "Intermediate Core Bond",
-      "exchange": "NYSE"
-     },
-     {
       "ticker": "JPLD",
       "symbol": "JPLD",
       "name": "J P Morgan Exchange-Traded Fund Trust - Limited Duration Bond ETF",
@@ -13290,17 +13323,6 @@
       "category_score": 78.0,
       "sector": null,
       "industry": "Short-Term Bond",
-      "exchange": "NYSEArca"
-     },
-     {
-      "ticker": "LQDH",
-      "symbol": "LQDH",
-      "name": "iShares Interest Rate Hedged Corporate Bond ETF",
-      "score": 78.0,
-      "label": "Buy",
-      "category_score": 78.0,
-      "sector": null,
-      "industry": "Ultrashort Bond",
       "exchange": "NYSEArca"
      },
      {
@@ -13324,28 +13346,6 @@
       "sector": null,
       "industry": "Short Government",
       "exchange": "NYSEArca"
-     },
-     {
-      "ticker": "SKOR",
-      "symbol": "SKOR",
-      "name": "Northern Trust Credit-Scored US Corporate Bond ETF",
-      "score": 78.0,
-      "label": "Buy",
-      "category_score": 78.0,
-      "sector": null,
-      "industry": "Corporate Bond",
-      "exchange": "NasdaqGM"
-     },
-     {
-      "ticker": "VCSH",
-      "symbol": "VCSH",
-      "name": "Vanguard Short-Term Corporate Bond Index Fund ETF Shares",
-      "score": 78.0,
-      "label": "Buy",
-      "category_score": 78.0,
-      "sector": null,
-      "industry": "Short-Term Bond",
-      "exchange": "NasdaqGM"
      }
     ]
    },
@@ -13380,6 +13380,17 @@
       "exchange": "NYSEArca"
      },
      {
+      "ticker": "SPDW",
+      "symbol": "SPDW",
+      "name": "State Street SPDR Portfolio Developed World ex-US ETF",
+      "score": 79.0,
+      "label": "Buy",
+      "category_score": 100.0,
+      "sector": null,
+      "industry": "Foreign Large Blend",
+      "exchange": "NYSEArca"
+     },
+     {
       "ticker": "SCHO",
       "symbol": "SCHO",
       "name": "Schwab Short-Term U.S. Treasury ETF",
@@ -13388,17 +13399,6 @@
       "category_score": 100.0,
       "sector": null,
       "industry": "Short Government",
-      "exchange": "NYSEArca"
-     },
-     {
-      "ticker": "SPDW",
-      "symbol": "SPDW",
-      "name": "State Street SPDR Portfolio Developed World ex-US ETF",
-      "score": 78.0,
-      "label": "Buy",
-      "category_score": 100.0,
-      "sector": null,
-      "industry": "Foreign Large Blend",
       "exchange": "NYSEArca"
      },
      {
@@ -13446,6 +13446,17 @@
       "exchange": "NasdaqGM"
      },
      {
+      "ticker": "VEA",
+      "symbol": "VEA",
+      "name": "Vanguard FTSE Developed Markets Index Fund ETF Shares",
+      "score": 77.0,
+      "label": "Buy",
+      "category_score": 100.0,
+      "sector": null,
+      "industry": "Foreign Large Blend",
+      "exchange": "NYSEArca"
+     },
+     {
       "ticker": "VTIP",
       "symbol": "VTIP",
       "name": "Vanguard Short-Term Inflation-Protected Securities Index Fund ETF Shares",
@@ -13487,17 +13498,6 @@
       "category_score": 100.0,
       "sector": null,
       "industry": "Short Government",
-      "exchange": "NYSEArca"
-     },
-     {
-      "ticker": "VEA",
-      "symbol": "VEA",
-      "name": "Vanguard FTSE Developed Markets Index Fund ETF Shares",
-      "score": 76.0,
-      "label": "Buy",
-      "category_score": 100.0,
-      "sector": null,
-      "industry": "Foreign Large Blend",
       "exchange": "NYSEArca"
      },
      {
@@ -13567,14 +13567,14 @@
       "exchange": "NYSEArca"
      },
      {
-      "ticker": "BKLC",
-      "symbol": "BKLC",
-      "name": "BNY Mellon US Large Cap Core Equity ETF",
+      "ticker": "SCHZ",
+      "symbol": "SCHZ",
+      "name": "Schwab U.S. Aggregate Bond ETF",
       "score": 74.0,
       "label": "Buy",
       "category_score": 100.0,
       "sector": null,
-      "industry": "Large Blend",
+      "industry": "Intermediate Core Bond",
       "exchange": "NYSEArca"
      }
     ]
@@ -13635,7 +13635,7 @@
       "ticker": "CHPY",
       "symbol": "CHPY",
       "name": "YieldMax Semiconductor Portfolio Option Income ETF",
-      "score": 51.0,
+      "score": 50.0,
       "label": "Hold",
       "category_score": 100.0,
       "sector": null,
@@ -13657,23 +13657,12 @@
       "ticker": "FLTW",
       "symbol": "FLTW",
       "name": "Franklin FTSE Taiwan ETF",
-      "score": 68.0,
+      "score": 67.0,
       "label": "Buy",
       "category_score": 99.6,
       "sector": null,
       "industry": "Greater China Region",
       "exchange": "NYSEArca"
-     },
-     {
-      "ticker": "PIT",
-      "symbol": "PIT",
-      "name": "VanEck Commodity Strategy ETF",
-      "score": 68.0,
-      "label": "Buy",
-      "category_score": 99.6,
-      "sector": null,
-      "industry": "Commodities Broad Basket",
-      "exchange": "Cboe US"
      },
      {
       "ticker": "SFLO",
@@ -13701,7 +13690,7 @@
       "ticker": "BNO",
       "symbol": "BNO",
       "name": "United States Brent Oil Fund, LP",
-      "score": 53.0,
+      "score": 52.0,
       "label": "Hold",
       "category_score": 99.6,
       "sector": null,
@@ -13720,17 +13709,6 @@
       "exchange": "NYSE"
      },
      {
-      "ticker": "EMEQ",
-      "symbol": "EMEQ",
-      "name": "Nomura Focused Emerging Markets Equity ETF",
-      "score": 50.0,
-      "label": "Hold",
-      "category_score": 99.6,
-      "sector": null,
-      "industry": "Diversified Emerging Mkts",
-      "exchange": "NasdaqGM"
-     },
-     {
       "ticker": "VLUE",
       "symbol": "VLUE",
       "name": "iShares MSCI USA Value Factor ETF",
@@ -13747,7 +13725,7 @@
       "name": "Freedom 100 Emerging Markets ETF",
       "score": 59.0,
       "label": "Hold",
-      "category_score": 98.4,
+      "category_score": 99.0,
       "sector": null,
       "industry": "Diversified Emerging Mkts",
       "exchange": "Cboe US"
@@ -13786,6 +13764,17 @@
       "exchange": "Cboe US"
      },
      {
+      "ticker": "XLE",
+      "symbol": "XLE",
+      "name": "State Street Energy Select Sector SPDR ETF",
+      "score": 84.0,
+      "label": "Strong Buy",
+      "category_score": 97.7,
+      "sector": null,
+      "industry": "Equity Energy",
+      "exchange": "NYSEArca"
+     },
+     {
       "ticker": "GCOW",
       "symbol": "GCOW",
       "name": "Pacer Global Cash Cows Dividend ETF",
@@ -13806,6 +13795,17 @@
       "sector": null,
       "industry": "Mid-Cap Blend",
       "exchange": "Cboe US"
+     },
+     {
+      "ticker": "PWB",
+      "symbol": "PWB",
+      "name": "Invesco Large Cap Growth ETF",
+      "score": 61.0,
+      "label": "Hold",
+      "category_score": 97.4,
+      "sector": null,
+      "industry": "Large Growth",
+      "exchange": "NYSEArca"
      }
     ]
    },
@@ -13876,7 +13876,7 @@
       "ticker": "NHYB",
       "symbol": "NHYB",
       "name": "Nuveen High Yield Corporate Bond ETF",
-      "score": 74.0,
+      "score": 73.0,
       "label": "Buy",
       "category_score": 100.0,
       "sector": null,
@@ -13972,14 +13972,14 @@
       "exchange": "Cboe US"
      },
      {
-      "ticker": "JEPI",
-      "symbol": "JEPI",
-      "name": "JPMorgan Equity Premium Income ETF",
+      "ticker": "BCI",
+      "symbol": "BCI",
+      "name": "abrdn Bloomberg All Commodity Strategy K-1 Free ETF",
       "score": 65.0,
       "label": "Buy",
       "category_score": 100.0,
       "sector": null,
-      "industry": "Derivative Income",
+      "industry": "Commodities Broad Basket",
       "exchange": "NYSEArca"
      },
      {
@@ -13994,17 +13994,6 @@
       "exchange": "NYSEArca"
      },
      {
-      "ticker": "BCI",
-      "symbol": "BCI",
-      "name": "abrdn Bloomberg All Commodity Strategy K-1 Free ETF",
-      "score": 64.0,
-      "label": "Hold",
-      "category_score": 100.0,
-      "sector": null,
-      "industry": "Commodities Broad Basket",
-      "exchange": "NYSEArca"
-     },
-     {
       "ticker": "HYBL",
       "symbol": "HYBL",
       "name": "State Street Blackstone High Income ETF",
@@ -14014,6 +14003,17 @@
       "sector": null,
       "industry": "High Yield Bond",
       "exchange": "Cboe US"
+     },
+     {
+      "ticker": "JEPI",
+      "symbol": "JEPI",
+      "name": "JPMorgan Equity Premium Income ETF",
+      "score": 64.0,
+      "label": "Hold",
+      "category_score": 100.0,
+      "sector": null,
+      "industry": "Derivative Income",
+      "exchange": "NYSEArca"
      },
      {
       "ticker": "EFAA",
@@ -14202,21 +14202,10 @@
       "exchange": "NYSEArca"
      },
      {
-      "ticker": "SGOV",
-      "symbol": "SGOV",
-      "name": "iShares 0-3 Month Treasury Bond ETF",
-      "score": 71.0,
-      "label": "Buy",
-      "category_score": 99.9,
-      "sector": null,
-      "industry": "Ultrashort Bond",
-      "exchange": "NYSE"
-     },
-     {
       "ticker": "TFLO",
       "symbol": "TFLO",
       "name": "iShares Treasury Floating Rate Bond ETF",
-      "score": 71.0,
+      "score": 72.0,
       "label": "Buy",
       "category_score": 99.9,
       "sector": null,
@@ -14227,12 +14216,23 @@
       "ticker": "MYCH",
       "symbol": "MYCH",
       "name": "State Street My2028 Corporate Bond ETF",
-      "score": 70.0,
+      "score": 71.0,
       "label": "Buy",
       "category_score": 99.9,
       "sector": null,
       "industry": "Target Maturity",
       "exchange": "NasdaqGM"
+     },
+     {
+      "ticker": "SGOV",
+      "symbol": "SGOV",
+      "name": "iShares 0-3 Month Treasury Bond ETF",
+      "score": 71.0,
+      "label": "Buy",
+      "category_score": 99.9,
+      "sector": null,
+      "industry": "Ultrashort Bond",
+      "exchange": "NYSE"
      },
      {
       "ticker": "CLIP",
@@ -14515,53 +14515,9 @@
       "name": "Sandisk Corporation",
       "score": 72.0,
       "label": "Buy",
-      "category_score": 81.0,
+      "category_score": 80.8,
       "sector": "Technology",
       "industry": "Computer Hardware",
-      "exchange": "NasdaqGS"
-     },
-     {
-      "ticker": "APH",
-      "symbol": "APH",
-      "name": "Amphenol Corporation",
-      "score": 76.0,
-      "label": "Buy",
-      "category_score": 80.6,
-      "sector": "Technology",
-      "industry": "Electronic Components",
-      "exchange": "NYSE"
-     },
-     {
-      "ticker": "ATAT",
-      "symbol": "ATAT",
-      "name": "Atour Lifestyle Holdings Limited",
-      "score": 79.0,
-      "label": "Buy",
-      "category_score": 80.5,
-      "sector": "Consumer Cyclical",
-      "industry": "Lodging",
-      "exchange": "NasdaqGS"
-     },
-     {
-      "ticker": "ANET",
-      "symbol": "ANET",
-      "name": "Arista Networks, Inc.",
-      "score": 75.0,
-      "label": "Buy",
-      "category_score": 80.4,
-      "sector": "Technology",
-      "industry": "Computer Hardware",
-      "exchange": "NYSE"
-     },
-     {
-      "ticker": "AVGO",
-      "symbol": "AVGO",
-      "name": "Broadcom Inc.",
-      "score": 67.0,
-      "label": "Buy",
-      "category_score": 80.3,
-      "sector": "Technology",
-      "industry": "Semiconductors",
       "exchange": "NasdaqGS"
      },
      {
@@ -14570,7 +14526,51 @@
       "name": "Micron Technology, Inc.",
       "score": 78.0,
       "label": "Buy",
-      "category_score": 80.3,
+      "category_score": 80.7,
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "exchange": "NasdaqGS"
+     },
+     {
+      "ticker": "APH",
+      "symbol": "APH",
+      "name": "Amphenol Corporation",
+      "score": 76.0,
+      "label": "Buy",
+      "category_score": 80.7,
+      "sector": "Technology",
+      "industry": "Electronic Components",
+      "exchange": "NYSE"
+     },
+     {
+      "ticker": "ANET",
+      "symbol": "ANET",
+      "name": "Arista Networks, Inc.",
+      "score": 75.0,
+      "label": "Buy",
+      "category_score": 80.5,
+      "sector": "Technology",
+      "industry": "Computer Hardware",
+      "exchange": "NYSE"
+     },
+     {
+      "ticker": "ATAT",
+      "symbol": "ATAT",
+      "name": "Atour Lifestyle Holdings Limited",
+      "score": 79.0,
+      "label": "Buy",
+      "category_score": 80.4,
+      "sector": "Consumer Cyclical",
+      "industry": "Lodging",
+      "exchange": "NasdaqGS"
+     },
+     {
+      "ticker": "AVGO",
+      "symbol": "AVGO",
+      "name": "Broadcom Inc.",
+      "score": 67.0,
+      "label": "Buy",
+      "category_score": 80.4,
       "sector": "Technology",
       "industry": "Semiconductors",
       "exchange": "NasdaqGS"
@@ -14581,7 +14581,7 @@
       "name": "SK hynix Inc.",
       "score": 66.0,
       "label": "Buy",
-      "category_score": 79.6,
+      "category_score": 79.7,
       "sector": "Technology",
       "industry": "Semiconductors",
       "exchange": "NasdaqGS"
@@ -14598,6 +14598,28 @@
       "exchange": "NasdaqCM"
      },
      {
+      "ticker": "CXW",
+      "symbol": "CXW",
+      "name": "CoreCivic, Inc.",
+      "score": 82.0,
+      "label": "Strong Buy",
+      "category_score": 79.0,
+      "sector": "Industrials",
+      "industry": "Security & Protection Services",
+      "exchange": "NYSE"
+     },
+     {
+      "ticker": "CHYM",
+      "symbol": "CHYM",
+      "name": "Chime Financial, Inc.",
+      "score": 74.0,
+      "label": "Buy",
+      "category_score": 78.2,
+      "sector": "Technology",
+      "industry": "Software\u2014Application",
+      "exchange": "NasdaqGS"
+     },
+     {
       "ticker": "SEZL",
       "symbol": "SEZL",
       "name": "Sezzle Inc.",
@@ -14607,28 +14629,6 @@
       "sector": "Financial Services",
       "industry": "Credit Services",
       "exchange": "NasdaqCM"
-     },
-     {
-      "ticker": "TSM",
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor Manufacturing Company Limited",
-      "score": 65.0,
-      "label": "Buy",
-      "category_score": 78.0,
-      "sector": "Technology",
-      "industry": "Semiconductors",
-      "exchange": "NYSE"
-     },
-     {
-      "ticker": "CHYM",
-      "symbol": "CHYM",
-      "name": "Chime Financial, Inc.",
-      "score": 74.0,
-      "label": "Buy",
-      "category_score": 78.0,
-      "sector": "Technology",
-      "industry": "Software\u2014Application",
-      "exchange": "NasdaqGS"
      },
      {
       "ticker": "KNSA",
@@ -14664,17 +14664,6 @@
       "exchange": "NasdaqGS"
      },
      {
-      "ticker": "VEON",
-      "symbol": "VEON",
-      "name": "VEON Ltd.",
-      "score": 71.0,
-      "label": "Buy",
-      "category_score": 76.5,
-      "sector": "Communication Services",
-      "industry": "Telecom Services",
-      "exchange": "NasdaqGS"
-     },
-     {
       "ticker": "HNGE",
       "symbol": "HNGE",
       "name": "Hinge Health, Inc.",
@@ -14684,6 +14673,17 @@
       "sector": "Healthcare",
       "industry": "Health Information Services",
       "exchange": "NYSE"
+     },
+     {
+      "ticker": "VEON",
+      "symbol": "VEON",
+      "name": "VEON Ltd.",
+      "score": 71.0,
+      "label": "Buy",
+      "category_score": 76.5,
+      "sector": "Communication Services",
+      "industry": "Telecom Services",
+      "exchange": "NasdaqGS"
      },
      {
       "ticker": "NVDA",
@@ -14702,20 +14702,9 @@
       "name": "Vertiv Holdings Co",
       "score": 62.0,
       "label": "Hold",
-      "category_score": 76.2,
+      "category_score": 76.3,
       "sector": "Industrials",
       "industry": "Electrical Equipment & Parts",
-      "exchange": "NYSE"
-     },
-     {
-      "ticker": "ATI",
-      "symbol": "ATI",
-      "name": "ATI Inc.",
-      "score": 74.0,
-      "label": "Buy",
-      "category_score": 76.2,
-      "sector": "Industrials",
-      "industry": "Metal Fabrication",
       "exchange": "NYSE"
      },
      {
@@ -14728,6 +14717,17 @@
       "sector": "Technology",
       "industry": "Semiconductors",
       "exchange": "NasdaqGS"
+     },
+     {
+      "ticker": "ATI",
+      "symbol": "ATI",
+      "name": "ATI Inc.",
+      "score": 74.0,
+      "label": "Buy",
+      "category_score": 76.2,
+      "sector": "Industrials",
+      "industry": "Metal Fabrication",
+      "exchange": "NYSE"
      }
     ]
    },
@@ -14784,6 +14784,17 @@
       "exchange": "NasdaqGS"
      },
      {
+      "ticker": "FTAI",
+      "symbol": "FTAI",
+      "name": "FTAI Aviation Ltd.",
+      "score": 57.0,
+      "label": "Hold",
+      "category_score": 95.4,
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "exchange": "NasdaqGS"
+     },
+     {
       "ticker": "SMTC",
       "symbol": "SMTC",
       "name": "Semtech Corporation",
@@ -14792,17 +14803,6 @@
       "category_score": 95.4,
       "sector": "Technology",
       "industry": "Semiconductors",
-      "exchange": "NasdaqGS"
-     },
-     {
-      "ticker": "FTAI",
-      "symbol": "FTAI",
-      "name": "FTAI Aviation Ltd.",
-      "score": 57.0,
-      "label": "Hold",
-      "category_score": 95.3,
-      "sector": "Industrials",
-      "industry": "Aerospace & Defense",
       "exchange": "NasdaqGS"
      },
      {
@@ -14822,7 +14822,7 @@
       "name": "Karman Holdings Inc.",
       "score": 52.0,
       "label": "Hold",
-      "category_score": 94.4,
+      "category_score": 94.5,
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
       "exchange": "NYSE"
@@ -14855,7 +14855,7 @@
       "name": "Silicon Motion Technology Corporation",
       "score": 55.0,
       "label": "Hold",
-      "category_score": 93.9,
+      "category_score": 94.0,
       "sector": "Technology",
       "industry": "Semiconductors",
       "exchange": "NasdaqGS"
@@ -14866,7 +14866,7 @@
       "name": "Broadcom Inc.",
       "score": 67.0,
       "label": "Buy",
-      "category_score": 93.7,
+      "category_score": 93.8,
       "sector": "Technology",
       "industry": "Semiconductors",
       "exchange": "NasdaqGS"
@@ -14877,7 +14877,7 @@
       "name": "AnaptysBio, Inc.",
       "score": 49.0,
       "label": "Hold",
-      "category_score": 93.7,
+      "category_score": 93.8,
       "sector": "Healthcare",
       "industry": "Biotechnology",
       "exchange": "NasdaqGS"
@@ -14888,7 +14888,7 @@
       "name": "SK hynix Inc.",
       "score": 66.0,
       "label": "Buy",
-      "category_score": 93.2,
+      "category_score": 93.3,
       "sector": "Technology",
       "industry": "Semiconductors",
       "exchange": "NasdaqGS"
@@ -14899,7 +14899,7 @@
       "name": "Marvell Technology, Inc.",
       "score": 51.0,
       "label": "Hold",
-      "category_score": 92.7,
+      "category_score": 92.8,
       "sector": "Technology",
       "industry": "Semiconductors",
       "exchange": "NasdaqGS"
@@ -14910,7 +14910,7 @@
       "name": "Grab Holdings Limited",
       "score": 45.0,
       "label": "Hold",
-      "category_score": 92.6,
+      "category_score": 92.7,
       "sector": "Technology",
       "industry": "Software\u2014Application",
       "exchange": "NasdaqGS"
@@ -14938,26 +14938,26 @@
       "exchange": "NasdaqGS"
      },
      {
-      "ticker": "STX",
-      "symbol": "STX",
-      "name": "Seagate Technology Holdings plc",
-      "score": 59.0,
-      "label": "Hold",
-      "category_score": 92.3,
-      "sector": "Technology",
-      "industry": "Computer Hardware",
-      "exchange": "NasdaqGS"
-     },
-     {
       "ticker": "FPS",
       "symbol": "FPS",
       "name": "Forgent Power Solutions, Inc.",
       "score": 52.0,
       "label": "Hold",
-      "category_score": 92.1,
+      "category_score": 92.2,
       "sector": "Industrials",
       "industry": "Electrical Equipment & Parts",
       "exchange": "NYSE"
+     },
+     {
+      "ticker": "SITM",
+      "symbol": "SITM",
+      "name": "SiTime Corporation",
+      "score": 49.0,
+      "label": "Hold",
+      "category_score": 92.0,
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "exchange": "NasdaqGM"
      }
     ]
    },
@@ -15912,6 +15912,17 @@
       "exchange": "NYSE"
      },
      {
+      "ticker": "DSGR",
+      "symbol": "DSGR",
+      "name": "Distribution Solutions Group, Inc.",
+      "score": 56.0,
+      "label": "Hold",
+      "category_score": 100.0,
+      "sector": "Industrials",
+      "industry": "Industrial Distribution",
+      "exchange": "NasdaqGS"
+     },
+     {
       "ticker": "BRK-A",
       "symbol": "BRK-A",
       "name": "Berkshire Hathaway Inc.",
@@ -15943,6 +15954,17 @@
       "sector": "Energy",
       "industry": "Oil & Gas Drilling",
       "exchange": "NYSE"
+     },
+     {
+      "ticker": "PSNL",
+      "symbol": "PSNL",
+      "name": "Personalis, Inc.",
+      "score": 46.0,
+      "label": "Hold",
+      "category_score": 100.0,
+      "sector": "Healthcare",
+      "industry": "Diagnostics & Research",
+      "exchange": "NasdaqGM"
      },
      {
       "ticker": "CHCO",
@@ -16085,28 +16107,6 @@
       "category_score": 95.7,
       "sector": "Utilities",
       "industry": "Utilities\u2014Regulated Water",
-      "exchange": "NYSE"
-     },
-     {
-      "ticker": "DUK",
-      "symbol": "DUK",
-      "name": "Duke Energy Corporation",
-      "score": 60.0,
-      "label": "Hold",
-      "category_score": 95.7,
-      "sector": "Utilities",
-      "industry": "Utilities\u2014Regulated Electric",
-      "exchange": "NYSE"
-     },
-     {
-      "ticker": "THG",
-      "symbol": "THG",
-      "name": "The Hanover Insurance Group, Inc.",
-      "score": 63.0,
-      "label": "Hold",
-      "category_score": 95.6,
-      "sector": "Financial Services",
-      "industry": "Insurance\u2014Property & Casualty",
       "exchange": "NYSE"
      }
     ]
@@ -16353,7 +16353,7 @@
       "ticker": "MOW40986-USD",
       "symbol": "MOW",
       "name": "MowCat",
-      "score": 86.0,
+      "score": 87.0,
       "label": "Strong Buy",
       "category_score": null,
       "sector": null,
@@ -16364,19 +16364,8 @@
       "ticker": "JST-USD",
       "symbol": "JST",
       "name": "JUST",
-      "score": 83.0,
+      "score": 82.0,
       "label": "Strong Buy",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "RITUAL-USD",
-      "symbol": "RITUAL",
-      "name": "Ritual",
-      "score": 68.0,
-      "label": "Buy",
       "category_score": null,
       "sector": null,
       "industry": null,
@@ -16386,19 +16375,8 @@
       "ticker": "TRX-USD",
       "symbol": "TRX",
       "name": "TRON",
-      "score": 68.0,
+      "score": 69.0,
       "label": "Buy",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "LEO-USD",
-      "symbol": "LEO",
-      "name": "UNUS SED LEO",
-      "score": 64.0,
-      "label": "Hold",
       "category_score": null,
       "sector": null,
       "industry": null,
@@ -16408,7 +16386,7 @@
       "ticker": "PIEVERSE-USD",
       "symbol": "PIEVERSE",
       "name": "Pieverse",
-      "score": 63.0,
+      "score": 64.0,
       "label": "Hold",
       "category_score": null,
       "sector": null,
@@ -16416,10 +16394,21 @@
       "exchange": null
      },
      {
-      "ticker": "DGAI-USD",
-      "symbol": "DGAI",
-      "name": "DGrid AI",
-      "score": 61.0,
+      "ticker": "RITUAL-USD",
+      "symbol": "RITUAL",
+      "name": "Ritual",
+      "score": 64.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "LEO-USD",
+      "symbol": "LEO",
+      "name": "UNUS SED LEO",
+      "score": 63.0,
       "label": "Hold",
       "category_score": null,
       "sector": null,
@@ -16438,98 +16427,21 @@
       "exchange": null
      },
      {
-      "ticker": "BNB-USD",
-      "symbol": "BNB",
-      "name": "BNB",
-      "score": 60.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "BTC-USD",
-      "symbol": "BTC",
-      "name": "Bitcoin",
-      "score": 60.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
       "ticker": "WFI-USD",
       "symbol": "WFI",
       "name": "WeFi",
+      "score": 61.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "ALGO-USD",
+      "symbol": "ALGO",
+      "name": "Algorand",
       "score": 60.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "DRV35014-USD",
-      "symbol": "DRV",
-      "name": "Derive",
-      "score": 59.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "HYPE32196-USD",
-      "symbol": "HYPE",
-      "name": "Hyperliquid",
-      "score": 58.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "NEAR-USD",
-      "symbol": "NEAR",
-      "name": "NEAR Protocol",
-      "score": 58.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "ZEC-USD",
-      "symbol": "ZEC",
-      "name": "Zcash",
-      "score": 58.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "BDX-USD",
-      "symbol": "BDX",
-      "name": "Beldex",
-      "score": 57.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "CAP40531-USD",
-      "symbol": "CAP",
-      "name": "Cap",
-      "score": 57.0,
       "label": "Hold",
       "category_score": null,
       "sector": null,
@@ -16540,7 +16452,84 @@
       "ticker": "APEPE27048-USD",
       "symbol": "APEPE",
       "name": "Ape and Pepe",
-      "score": 56.0,
+      "score": 59.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "DGAI-USD",
+      "symbol": "DGAI",
+      "name": "DGrid AI",
+      "score": 59.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "BNB-USD",
+      "symbol": "BNB",
+      "name": "BNB",
+      "score": 58.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "BTC-USD",
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "score": 58.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "DRV35014-USD",
+      "symbol": "DRV",
+      "name": "Derive",
+      "score": 57.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "HYPE32196-USD",
+      "symbol": "HYPE",
+      "name": "Hyperliquid",
+      "score": 57.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "ZEC-USD",
+      "symbol": "ZEC",
+      "name": "Zcash",
+      "score": 57.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "BDX-USD",
+      "symbol": "BDX",
+      "name": "Beldex",
+      "score": 55.0,
       "label": "Hold",
       "category_score": null,
       "sector": null,
@@ -16551,7 +16540,18 @@
       "ticker": "ETH-USD",
       "symbol": "ETH",
       "name": "Ethereum",
-      "score": 56.0,
+      "score": 55.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "NEAR-USD",
+      "symbol": "NEAR",
+      "name": "NEAR Protocol",
+      "score": 55.0,
       "label": "Hold",
       "category_score": null,
       "sector": null,
@@ -16562,7 +16562,7 @@
       "ticker": "OKB-USD",
       "symbol": "OKB",
       "name": "OKB",
-      "score": 56.0,
+      "score": 54.0,
       "label": "Hold",
       "category_score": null,
       "sector": null,
@@ -17840,6 +17840,17 @@
       "exchange": "NYSE"
      },
      {
+      "ticker": "SU",
+      "symbol": "SU",
+      "name": "Suncor Energy Inc.",
+      "score": 72.0,
+      "label": "Buy",
+      "category_score": null,
+      "sector": "Energy",
+      "industry": "Oil & Gas Integrated",
+      "exchange": "NYSE"
+     },
+     {
       "ticker": "LB",
       "symbol": "LB",
       "name": "LandBridge Corporation",
@@ -17851,21 +17862,21 @@
       "exchange": "NYSE"
      },
      {
-      "ticker": "SU",
-      "symbol": "SU",
-      "name": "Suncor Energy Inc.",
-      "score": 71.0,
-      "label": "Buy",
-      "category_score": null,
-      "sector": "Energy",
-      "industry": "Oil & Gas Integrated",
-      "exchange": "NYSE"
-     },
-     {
       "ticker": "TNK",
       "symbol": "TNK",
       "name": "Teekay Tankers Ltd.",
       "score": 71.0,
+      "label": "Buy",
+      "category_score": null,
+      "sector": "Energy",
+      "industry": "Oil & Gas Midstream",
+      "exchange": "NYSE"
+     },
+     {
+      "ticker": "BWLP",
+      "symbol": "BWLP",
+      "name": "BW LPG Limited",
+      "score": 70.0,
       "label": "Buy",
       "category_score": null,
       "sector": "Energy",
@@ -17920,17 +17931,6 @@
       "ticker": "AM",
       "symbol": "AM",
       "name": "Antero Midstream Corporation",
-      "score": 67.0,
-      "label": "Buy",
-      "category_score": null,
-      "sector": "Energy",
-      "industry": "Oil & Gas Midstream",
-      "exchange": "NYSE"
-     },
-     {
-      "ticker": "BWLP",
-      "symbol": "BWLP",
-      "name": "BW LPG Limited",
       "score": 67.0,
       "label": "Buy",
       "category_score": null,
@@ -19001,6 +19001,17 @@
       "exchange": "NYSE"
      },
      {
+      "ticker": "NWN",
+      "symbol": "NWN",
+      "name": "Northwest Natural Holding Company",
+      "score": 64.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": "Utilities",
+      "industry": "Utilities\u2014Regulated Gas",
+      "exchange": "NYSE"
+     },
+     {
       "ticker": "AVA",
       "symbol": "AVA",
       "name": "Avista Corporation",
@@ -19020,17 +19031,6 @@
       "category_score": null,
       "sector": "Utilities",
       "industry": "Utilities\u2014Regulated Electric",
-      "exchange": "NYSE"
-     },
-     {
-      "ticker": "NWN",
-      "symbol": "NWN",
-      "name": "Northwest Natural Holding Company",
-      "score": 63.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": "Utilities",
-      "industry": "Utilities\u2014Regulated Gas",
       "exchange": "NYSE"
      },
      {
@@ -19538,6 +19538,17 @@
       "exchange": "Toronto"
      },
      {
+      "ticker": "CGI.TO",
+      "symbol": "CGI.TO",
+      "name": "Canadian General Investments Ord",
+      "score": 54.0,
+      "label": "Hold",
+      "category_score": 79.6,
+      "sector": "Financial Services",
+      "industry": "Asset Management",
+      "exchange": "Toronto"
+     },
+     {
       "ticker": "CCL-B.TO",
       "symbol": "CCL-B.TO",
       "name": "CCL Industries Inc.",
@@ -19546,17 +19557,6 @@
       "category_score": 79.5,
       "sector": "Consumer Cyclical",
       "industry": "Packaging & Containers",
-      "exchange": "Toronto"
-     },
-     {
-      "ticker": "ATD.TO",
-      "symbol": "ATD.TO",
-      "name": "Alimentation Couche-Tard Inc.",
-      "score": 61.0,
-      "label": "Hold",
-      "category_score": 79.3,
-      "sector": "Consumer Cyclical",
-      "industry": "Specialty Retail",
       "exchange": "Toronto"
      }
     ]
@@ -19735,6 +19735,17 @@
       "exchange": "Toronto"
      },
      {
+      "ticker": "CGI.TO",
+      "symbol": "CGI.TO",
+      "name": "Canadian General Investments Ord",
+      "score": 54.0,
+      "label": "Hold",
+      "category_score": 71.5,
+      "sector": "Financial Services",
+      "industry": "Asset Management",
+      "exchange": "Toronto"
+     },
+     {
       "ticker": "MEQ.TO",
       "symbol": "MEQ.TO",
       "name": "Mainstreet Equity Corp.",
@@ -19776,17 +19787,6 @@
       "category_score": 70.7,
       "sector": "Basic Materials",
       "industry": "Copper",
-      "exchange": "Toronto"
-     },
-     {
-      "ticker": "REI-UN.TO",
-      "symbol": "REI-UN.TO",
-      "name": "RioCan Real Estate Investment Trust",
-      "score": 51.0,
-      "label": "Hold",
-      "category_score": 70.6,
-      "sector": "Real Estate",
-      "industry": "REIT\u2014Retail",
       "exchange": "Toronto"
      }
     ]
@@ -20044,9 +20044,9 @@
       "ticker": "XLE",
       "symbol": "XLE",
       "name": "State Street Energy Select Sector SPDR ETF",
-      "score": 83.0,
+      "score": 84.0,
       "label": "Strong Buy",
-      "category_score": 83.0,
+      "category_score": 84.0,
       "sector": null,
       "industry": "Equity Energy",
       "exchange": "NYSEArca"
@@ -20126,6 +20126,17 @@
       "category_score": 79.0,
       "sector": null,
       "industry": "Derivative Income",
+      "exchange": "NYSEArca"
+     },
+     {
+      "ticker": "SPDW",
+      "symbol": "SPDW",
+      "name": "State Street SPDR Portfolio Developed World ex-US ETF",
+      "score": 79.0,
+      "label": "Buy",
+      "category_score": 79.0,
+      "sector": null,
+      "industry": "Foreign Large Blend",
       "exchange": "NYSEArca"
      },
      {
@@ -20217,17 +20228,6 @@
       "exchange": "NYSEArca"
      },
      {
-      "ticker": "SPDW",
-      "symbol": "SPDW",
-      "name": "State Street SPDR Portfolio Developed World ex-US ETF",
-      "score": 78.0,
-      "label": "Buy",
-      "category_score": 78.0,
-      "sector": null,
-      "industry": "Foreign Large Blend",
-      "exchange": "NYSEArca"
-     },
-     {
       "ticker": "VTV",
       "symbol": "VTV",
       "name": "Vanguard Morningstar Value ETF",
@@ -20239,15 +20239,15 @@
       "exchange": "NYSEArca"
      },
      {
-      "ticker": "VLUE",
-      "symbol": "VLUE",
-      "name": "iShares MSCI USA Value Factor ETF",
+      "ticker": "VEA",
+      "symbol": "VEA",
+      "name": "Vanguard FTSE Developed Markets Index Fund ETF Shares",
       "score": 77.0,
       "label": "Buy",
       "category_score": 77.0,
       "sector": null,
-      "industry": "Large Value",
-      "exchange": "Cboe US"
+      "industry": "Foreign Large Blend",
+      "exchange": "NYSEArca"
      }
     ]
    },
@@ -20280,17 +20280,6 @@
       "sector": null,
       "industry": "Ultrashort Bond",
       "exchange": "NYSEArca"
-     },
-     {
-      "ticker": "IGSB",
-      "symbol": "IGSB",
-      "name": "iShares 1-5 Year Investment Grade Corporate Bond ETF",
-      "score": 82.0,
-      "label": "Strong Buy",
-      "category_score": 82.0,
-      "sector": null,
-      "industry": "Short-Term Bond",
-      "exchange": "NasdaqGM"
      },
      {
       "ticker": "PULS",
@@ -20334,6 +20323,28 @@
       "category_score": 81.0,
       "sector": null,
       "industry": "Ultrashort Bond",
+      "exchange": "Cboe US"
+     },
+     {
+      "ticker": "IGSB",
+      "symbol": "IGSB",
+      "name": "iShares 1-5 Year Investment Grade Corporate Bond ETF",
+      "score": 81.0,
+      "label": "Strong Buy",
+      "category_score": 81.0,
+      "sector": null,
+      "industry": "Short-Term Bond",
+      "exchange": "NasdaqGM"
+     },
+     {
+      "ticker": "VCRM",
+      "symbol": "VCRM",
+      "name": "Vanguard Core Tax-Exempt Bond E",
+      "score": 81.0,
+      "label": "Strong Buy",
+      "category_score": 81.0,
+      "sector": null,
+      "industry": "Muni National Long",
       "exchange": "Cboe US"
      },
      {
@@ -20392,6 +20403,39 @@
       "exchange": "NasdaqGM"
      },
      {
+      "ticker": "JBND",
+      "symbol": "JBND",
+      "name": "Jpmorgan Active Bond ETF",
+      "score": 79.0,
+      "label": "Buy",
+      "category_score": 79.0,
+      "sector": null,
+      "industry": "Intermediate Core Bond",
+      "exchange": "NYSE"
+     },
+     {
+      "ticker": "LQDH",
+      "symbol": "LQDH",
+      "name": "iShares Interest Rate Hedged Corporate Bond ETF",
+      "score": 79.0,
+      "label": "Buy",
+      "category_score": 79.0,
+      "sector": null,
+      "industry": "Ultrashort Bond",
+      "exchange": "NYSEArca"
+     },
+     {
+      "ticker": "FLRN",
+      "symbol": "FLRN",
+      "name": "State Street SPDR Bloomberg Investment Grade Floating Rate ETF",
+      "score": 78.0,
+      "label": "Buy",
+      "category_score": 78.0,
+      "sector": null,
+      "industry": "Ultrashort Bond",
+      "exchange": "NYSEArca"
+     },
+     {
       "ticker": "IEF",
       "symbol": "IEF",
       "name": "iShares 7-10 Year Treasury Bond ETF",
@@ -20403,17 +20447,6 @@
       "exchange": "NasdaqGM"
      },
      {
-      "ticker": "JBND",
-      "symbol": "JBND",
-      "name": "Jpmorgan Active Bond ETF",
-      "score": 78.0,
-      "label": "Buy",
-      "category_score": 78.0,
-      "sector": null,
-      "industry": "Intermediate Core Bond",
-      "exchange": "NYSE"
-     },
-     {
       "ticker": "JPLD",
       "symbol": "JPLD",
       "name": "J P Morgan Exchange-Traded Fund Trust - Limited Duration Bond ETF",
@@ -20422,17 +20455,6 @@
       "category_score": 78.0,
       "sector": null,
       "industry": "Short-Term Bond",
-      "exchange": "NYSEArca"
-     },
-     {
-      "ticker": "LQDH",
-      "symbol": "LQDH",
-      "name": "iShares Interest Rate Hedged Corporate Bond ETF",
-      "score": 78.0,
-      "label": "Buy",
-      "category_score": 78.0,
-      "sector": null,
-      "industry": "Ultrashort Bond",
       "exchange": "NYSEArca"
      },
      {
@@ -20456,28 +20478,6 @@
       "sector": null,
       "industry": "Short Government",
       "exchange": "NYSEArca"
-     },
-     {
-      "ticker": "SKOR",
-      "symbol": "SKOR",
-      "name": "Northern Trust Credit-Scored US Corporate Bond ETF",
-      "score": 78.0,
-      "label": "Buy",
-      "category_score": 78.0,
-      "sector": null,
-      "industry": "Corporate Bond",
-      "exchange": "NasdaqGM"
-     },
-     {
-      "ticker": "VCSH",
-      "symbol": "VCSH",
-      "name": "Vanguard Short-Term Corporate Bond Index Fund ETF Shares",
-      "score": 78.0,
-      "label": "Buy",
-      "category_score": 78.0,
-      "sector": null,
-      "industry": "Short-Term Bond",
-      "exchange": "NasdaqGM"
      }
     ]
    },
@@ -20512,6 +20512,17 @@
       "exchange": "NYSEArca"
      },
      {
+      "ticker": "SPDW",
+      "symbol": "SPDW",
+      "name": "State Street SPDR Portfolio Developed World ex-US ETF",
+      "score": 79.0,
+      "label": "Buy",
+      "category_score": 100.0,
+      "sector": null,
+      "industry": "Foreign Large Blend",
+      "exchange": "NYSEArca"
+     },
+     {
       "ticker": "SCHO",
       "symbol": "SCHO",
       "name": "Schwab Short-Term U.S. Treasury ETF",
@@ -20520,17 +20531,6 @@
       "category_score": 100.0,
       "sector": null,
       "industry": "Short Government",
-      "exchange": "NYSEArca"
-     },
-     {
-      "ticker": "SPDW",
-      "symbol": "SPDW",
-      "name": "State Street SPDR Portfolio Developed World ex-US ETF",
-      "score": 78.0,
-      "label": "Buy",
-      "category_score": 100.0,
-      "sector": null,
-      "industry": "Foreign Large Blend",
       "exchange": "NYSEArca"
      },
      {
@@ -20578,6 +20578,17 @@
       "exchange": "NasdaqGM"
      },
      {
+      "ticker": "VEA",
+      "symbol": "VEA",
+      "name": "Vanguard FTSE Developed Markets Index Fund ETF Shares",
+      "score": 77.0,
+      "label": "Buy",
+      "category_score": 100.0,
+      "sector": null,
+      "industry": "Foreign Large Blend",
+      "exchange": "NYSEArca"
+     },
+     {
       "ticker": "VTIP",
       "symbol": "VTIP",
       "name": "Vanguard Short-Term Inflation-Protected Securities Index Fund ETF Shares",
@@ -20619,17 +20630,6 @@
       "category_score": 100.0,
       "sector": null,
       "industry": "Short Government",
-      "exchange": "NYSEArca"
-     },
-     {
-      "ticker": "VEA",
-      "symbol": "VEA",
-      "name": "Vanguard FTSE Developed Markets Index Fund ETF Shares",
-      "score": 76.0,
-      "label": "Buy",
-      "category_score": 100.0,
-      "sector": null,
-      "industry": "Foreign Large Blend",
       "exchange": "NYSEArca"
      },
      {
@@ -20699,14 +20699,14 @@
       "exchange": "NYSEArca"
      },
      {
-      "ticker": "BKLC",
-      "symbol": "BKLC",
-      "name": "BNY Mellon US Large Cap Core Equity ETF",
+      "ticker": "SCHZ",
+      "symbol": "SCHZ",
+      "name": "Schwab U.S. Aggregate Bond ETF",
       "score": 74.0,
       "label": "Buy",
       "category_score": 100.0,
       "sector": null,
-      "industry": "Large Blend",
+      "industry": "Intermediate Core Bond",
       "exchange": "NYSEArca"
      }
     ]
@@ -20767,7 +20767,7 @@
       "ticker": "CHPY",
       "symbol": "CHPY",
       "name": "YieldMax Semiconductor Portfolio Option Income ETF",
-      "score": 51.0,
+      "score": 50.0,
       "label": "Hold",
       "category_score": 100.0,
       "sector": null,
@@ -20789,23 +20789,12 @@
       "ticker": "FLTW",
       "symbol": "FLTW",
       "name": "Franklin FTSE Taiwan ETF",
-      "score": 68.0,
+      "score": 67.0,
       "label": "Buy",
       "category_score": 99.6,
       "sector": null,
       "industry": "Greater China Region",
       "exchange": "NYSEArca"
-     },
-     {
-      "ticker": "PIT",
-      "symbol": "PIT",
-      "name": "VanEck Commodity Strategy ETF",
-      "score": 68.0,
-      "label": "Buy",
-      "category_score": 99.6,
-      "sector": null,
-      "industry": "Commodities Broad Basket",
-      "exchange": "Cboe US"
      },
      {
       "ticker": "SFLO",
@@ -20833,7 +20822,7 @@
       "ticker": "BNO",
       "symbol": "BNO",
       "name": "United States Brent Oil Fund, LP",
-      "score": 53.0,
+      "score": 52.0,
       "label": "Hold",
       "category_score": 99.6,
       "sector": null,
@@ -20852,17 +20841,6 @@
       "exchange": "NYSE"
      },
      {
-      "ticker": "EMEQ",
-      "symbol": "EMEQ",
-      "name": "Nomura Focused Emerging Markets Equity ETF",
-      "score": 50.0,
-      "label": "Hold",
-      "category_score": 99.6,
-      "sector": null,
-      "industry": "Diversified Emerging Mkts",
-      "exchange": "NasdaqGM"
-     },
-     {
       "ticker": "VLUE",
       "symbol": "VLUE",
       "name": "iShares MSCI USA Value Factor ETF",
@@ -20879,7 +20857,7 @@
       "name": "Freedom 100 Emerging Markets ETF",
       "score": 59.0,
       "label": "Hold",
-      "category_score": 98.4,
+      "category_score": 99.0,
       "sector": null,
       "industry": "Diversified Emerging Mkts",
       "exchange": "Cboe US"
@@ -20918,6 +20896,17 @@
       "exchange": "Cboe US"
      },
      {
+      "ticker": "XLE",
+      "symbol": "XLE",
+      "name": "State Street Energy Select Sector SPDR ETF",
+      "score": 84.0,
+      "label": "Strong Buy",
+      "category_score": 97.7,
+      "sector": null,
+      "industry": "Equity Energy",
+      "exchange": "NYSEArca"
+     },
+     {
       "ticker": "GCOW",
       "symbol": "GCOW",
       "name": "Pacer Global Cash Cows Dividend ETF",
@@ -20938,6 +20927,17 @@
       "sector": null,
       "industry": "Mid-Cap Blend",
       "exchange": "Cboe US"
+     },
+     {
+      "ticker": "PWB",
+      "symbol": "PWB",
+      "name": "Invesco Large Cap Growth ETF",
+      "score": 61.0,
+      "label": "Hold",
+      "category_score": 97.4,
+      "sector": null,
+      "industry": "Large Growth",
+      "exchange": "NYSEArca"
      }
     ]
    },
@@ -21008,7 +21008,7 @@
       "ticker": "NHYB",
       "symbol": "NHYB",
       "name": "Nuveen High Yield Corporate Bond ETF",
-      "score": 74.0,
+      "score": 73.0,
       "label": "Buy",
       "category_score": 100.0,
       "sector": null,
@@ -21104,14 +21104,14 @@
       "exchange": "Cboe US"
      },
      {
-      "ticker": "JEPI",
-      "symbol": "JEPI",
-      "name": "JPMorgan Equity Premium Income ETF",
+      "ticker": "BCI",
+      "symbol": "BCI",
+      "name": "abrdn Bloomberg All Commodity Strategy K-1 Free ETF",
       "score": 65.0,
       "label": "Buy",
       "category_score": 100.0,
       "sector": null,
-      "industry": "Derivative Income",
+      "industry": "Commodities Broad Basket",
       "exchange": "NYSEArca"
      },
      {
@@ -21126,17 +21126,6 @@
       "exchange": "NYSEArca"
      },
      {
-      "ticker": "BCI",
-      "symbol": "BCI",
-      "name": "abrdn Bloomberg All Commodity Strategy K-1 Free ETF",
-      "score": 64.0,
-      "label": "Hold",
-      "category_score": 100.0,
-      "sector": null,
-      "industry": "Commodities Broad Basket",
-      "exchange": "NYSEArca"
-     },
-     {
       "ticker": "HYBL",
       "symbol": "HYBL",
       "name": "State Street Blackstone High Income ETF",
@@ -21146,6 +21135,17 @@
       "sector": null,
       "industry": "High Yield Bond",
       "exchange": "Cboe US"
+     },
+     {
+      "ticker": "JEPI",
+      "symbol": "JEPI",
+      "name": "JPMorgan Equity Premium Income ETF",
+      "score": 64.0,
+      "label": "Hold",
+      "category_score": 100.0,
+      "sector": null,
+      "industry": "Derivative Income",
+      "exchange": "NYSEArca"
      },
      {
       "ticker": "EFAA",
@@ -21334,21 +21334,10 @@
       "exchange": "NYSEArca"
      },
      {
-      "ticker": "SGOV",
-      "symbol": "SGOV",
-      "name": "iShares 0-3 Month Treasury Bond ETF",
-      "score": 71.0,
-      "label": "Buy",
-      "category_score": 99.9,
-      "sector": null,
-      "industry": "Ultrashort Bond",
-      "exchange": "NYSE"
-     },
-     {
       "ticker": "TFLO",
       "symbol": "TFLO",
       "name": "iShares Treasury Floating Rate Bond ETF",
-      "score": 71.0,
+      "score": 72.0,
       "label": "Buy",
       "category_score": 99.9,
       "sector": null,
@@ -21359,12 +21348,23 @@
       "ticker": "MYCH",
       "symbol": "MYCH",
       "name": "State Street My2028 Corporate Bond ETF",
-      "score": 70.0,
+      "score": 71.0,
       "label": "Buy",
       "category_score": 99.9,
       "sector": null,
       "industry": "Target Maturity",
       "exchange": "NasdaqGM"
+     },
+     {
+      "ticker": "SGOV",
+      "symbol": "SGOV",
+      "name": "iShares 0-3 Month Treasury Bond ETF",
+      "score": 71.0,
+      "label": "Buy",
+      "category_score": 99.9,
+      "sector": null,
+      "industry": "Ultrashort Bond",
+      "exchange": "NYSE"
      },
      {
       "ticker": "CLIP",
@@ -21647,7 +21647,7 @@
       "name": "SK hynix Inc.",
       "score": 76.0,
       "label": "Buy",
-      "category_score": 84.6,
+      "category_score": 84.7,
       "sector": "Technology",
       "industry": "Semiconductors",
       "exchange": "NasdaqGS"
@@ -21658,7 +21658,7 @@
       "name": "Sandisk Corporation",
       "score": 78.0,
       "label": "Buy",
-      "category_score": 84.0,
+      "category_score": 83.8,
       "sector": "Technology",
       "industry": "Computer Hardware",
       "exchange": "NasdaqGS"
@@ -21669,7 +21669,7 @@
       "name": "Micron Technology, Inc.",
       "score": 80.0,
       "label": "Strong Buy",
-      "category_score": 81.3,
+      "category_score": 81.7,
       "sector": "Technology",
       "industry": "Semiconductors",
       "exchange": "NasdaqGS"
@@ -21691,7 +21691,7 @@
       "name": "Atour Lifestyle Holdings Limited",
       "score": 78.0,
       "label": "Buy",
-      "category_score": 80.0,
+      "category_score": 79.9,
       "sector": "Consumer Cyclical",
       "industry": "Lodging",
       "exchange": "NasdaqGS"
@@ -21708,28 +21708,6 @@
       "exchange": "NYSE"
      },
      {
-      "ticker": "DAVE",
-      "symbol": "DAVE",
-      "name": "Dave Inc.",
-      "score": 70.0,
-      "label": "Buy",
-      "category_score": 78.9,
-      "sector": "Technology",
-      "industry": "Software\u2014Application",
-      "exchange": "NasdaqGM"
-     },
-     {
-      "ticker": "OPRA",
-      "symbol": "OPRA",
-      "name": "Opera Limited",
-      "score": 72.0,
-      "label": "Buy",
-      "category_score": 78.5,
-      "sector": "Communication Services",
-      "industry": "Internet Content & Information",
-      "exchange": "NasdaqGS"
-     },
-     {
       "ticker": "NVT",
       "symbol": "NVT",
       "name": "nVent Electric plc",
@@ -21739,6 +21717,17 @@
       "sector": "Industrials",
       "industry": "Electrical Equipment & Parts",
       "exchange": "NYSE"
+     },
+     {
+      "ticker": "DAVE",
+      "symbol": "DAVE",
+      "name": "Dave Inc.",
+      "score": 70.0,
+      "label": "Buy",
+      "category_score": 78.2,
+      "sector": "Technology",
+      "industry": "Software\u2014Application",
+      "exchange": "NasdaqGM"
      },
      {
       "ticker": "FSLR",
@@ -21752,17 +21741,6 @@
       "exchange": "NasdaqGS"
      },
      {
-      "ticker": "TSM",
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor Manufacturing Company Limited",
-      "score": 64.0,
-      "label": "Hold",
-      "category_score": 77.5,
-      "sector": "Technology",
-      "industry": "Semiconductors",
-      "exchange": "NYSE"
-     },
-     {
       "ticker": "SIMO",
       "symbol": "SIMO",
       "name": "Silicon Motion Technology Corporation",
@@ -21774,12 +21752,23 @@
       "exchange": "NasdaqGS"
      },
      {
+      "ticker": "CXW",
+      "symbol": "CXW",
+      "name": "CoreCivic, Inc.",
+      "score": 79.0,
+      "label": "Buy",
+      "category_score": 77.5,
+      "sector": "Industrials",
+      "industry": "Security & Protection Services",
+      "exchange": "NYSE"
+     },
+     {
       "ticker": "AVGO",
       "symbol": "AVGO",
       "name": "Broadcom Inc.",
       "score": 60.0,
       "label": "Hold",
-      "category_score": 76.8,
+      "category_score": 76.9,
       "sector": "Technology",
       "industry": "Semiconductors",
       "exchange": "NasdaqGS"
@@ -21856,10 +21845,21 @@
       "name": "Oracle Corporation",
       "score": 59.0,
       "label": "Hold",
-      "category_score": 75.3,
+      "category_score": 75.4,
       "sector": "Technology",
       "industry": "Software\u2014Infrastructure",
       "exchange": "NYSE"
+     },
+     {
+      "ticker": "DIOD",
+      "symbol": "DIOD",
+      "name": "Diodes Incorporated",
+      "score": 59.0,
+      "label": "Hold",
+      "category_score": 75.2,
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "exchange": "NasdaqGS"
      }
     ]
    },
@@ -21910,7 +21910,7 @@
       "name": "FTAI Aviation Ltd.",
       "score": 48.0,
       "label": "Hold",
-      "category_score": 95.3,
+      "category_score": 95.4,
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
       "exchange": "NasdaqGS"
@@ -21954,7 +21954,7 @@
       "name": "Silicon Motion Technology Corporation",
       "score": 61.0,
       "label": "Hold",
-      "category_score": 93.9,
+      "category_score": 94.0,
       "sector": "Technology",
       "industry": "Semiconductors",
       "exchange": "NasdaqGS"
@@ -21965,7 +21965,7 @@
       "name": "Broadcom Inc.",
       "score": 60.0,
       "label": "Hold",
-      "category_score": 93.7,
+      "category_score": 93.8,
       "sector": "Technology",
       "industry": "Semiconductors",
       "exchange": "NasdaqGS"
@@ -21976,7 +21976,7 @@
       "name": "SK hynix Inc.",
       "score": 76.0,
       "label": "Buy",
-      "category_score": 93.2,
+      "category_score": 93.3,
       "sector": "Technology",
       "industry": "Semiconductors",
       "exchange": "NasdaqGS"
@@ -21987,7 +21987,7 @@
       "name": "Marvell Technology, Inc.",
       "score": 47.0,
       "label": "Hold",
-      "category_score": 92.7,
+      "category_score": 92.8,
       "sector": "Technology",
       "industry": "Semiconductors",
       "exchange": "NasdaqGS"
@@ -21998,7 +21998,7 @@
       "name": "Grab Holdings Limited",
       "score": 56.0,
       "label": "Hold",
-      "category_score": 92.6,
+      "category_score": 92.7,
       "sector": "Technology",
       "industry": "Software\u2014Application",
       "exchange": "NasdaqGS"
@@ -22026,23 +22026,12 @@
       "exchange": "NasdaqGS"
      },
      {
-      "ticker": "STX",
-      "symbol": "STX",
-      "name": "Seagate Technology Holdings plc",
-      "score": 55.0,
-      "label": "Hold",
-      "category_score": 92.3,
-      "sector": "Technology",
-      "industry": "Computer Hardware",
-      "exchange": "NasdaqGS"
-     },
-     {
       "ticker": "FPS",
       "symbol": "FPS",
       "name": "Forgent Power Solutions, Inc.",
       "score": 48.0,
       "label": "Hold",
-      "category_score": 92.1,
+      "category_score": 92.2,
       "sector": "Industrials",
       "industry": "Electrical Equipment & Parts",
       "exchange": "NYSE"
@@ -22053,7 +22042,7 @@
       "name": "Oracle Corporation",
       "score": 59.0,
       "label": "Hold",
-      "category_score": 91.7,
+      "category_score": 91.8,
       "sector": "Technology",
       "industry": "Software\u2014Infrastructure",
       "exchange": "NYSE"
@@ -22070,6 +22059,17 @@
       "exchange": "NasdaqGS"
      },
      {
+      "ticker": "AMD",
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "score": 49.0,
+      "label": "Hold",
+      "category_score": 91.5,
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "exchange": "NasdaqGS"
+     },
+     {
       "ticker": "SE",
       "symbol": "SE",
       "name": "Sea Limited",
@@ -22081,12 +22081,12 @@
       "exchange": "NYSE"
      },
      {
-      "ticker": "AMD",
-      "symbol": "AMD",
-      "name": "Advanced Micro Devices, Inc.",
-      "score": 49.0,
+      "ticker": "DIOD",
+      "symbol": "DIOD",
+      "name": "Diodes Incorporated",
+      "score": 59.0,
       "label": "Hold",
-      "category_score": 91.4,
+      "category_score": 91.3,
       "sector": "Technology",
       "industry": "Semiconductors",
       "exchange": "NasdaqGS"
@@ -23066,6 +23066,17 @@
       "exchange": "NYSE"
      },
      {
+      "ticker": "DSGR",
+      "symbol": "DSGR",
+      "name": "Distribution Solutions Group, Inc.",
+      "score": 47.0,
+      "label": "Hold",
+      "category_score": 100.0,
+      "sector": "Industrials",
+      "industry": "Industrial Distribution",
+      "exchange": "NasdaqGS"
+     },
+     {
       "ticker": "BRK-A",
       "symbol": "BRK-A",
       "name": "Berkshire Hathaway Inc.",
@@ -23228,17 +23239,6 @@
       "category_score": 96.1,
       "sector": "Utilities",
       "industry": "Utilities\u2014Regulated Gas",
-      "exchange": "NYSE"
-     },
-     {
-      "ticker": "DUK",
-      "symbol": "DUK",
-      "name": "Duke Energy Corporation",
-      "score": 57.0,
-      "label": "Hold",
-      "category_score": 95.7,
-      "sector": "Utilities",
-      "industry": "Utilities\u2014Regulated Electric",
       "exchange": "NYSE"
      }
     ]
@@ -23485,7 +23485,7 @@
       "ticker": "MOW40986-USD",
       "symbol": "MOW",
       "name": "MowCat",
-      "score": 86.0,
+      "score": 87.0,
       "label": "Strong Buy",
       "category_score": null,
       "sector": null,
@@ -23496,19 +23496,8 @@
       "ticker": "JST-USD",
       "symbol": "JST",
       "name": "JUST",
-      "score": 83.0,
+      "score": 82.0,
       "label": "Strong Buy",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "RITUAL-USD",
-      "symbol": "RITUAL",
-      "name": "Ritual",
-      "score": 68.0,
-      "label": "Buy",
       "category_score": null,
       "sector": null,
       "industry": null,
@@ -23518,19 +23507,8 @@
       "ticker": "TRX-USD",
       "symbol": "TRX",
       "name": "TRON",
-      "score": 68.0,
+      "score": 69.0,
       "label": "Buy",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "LEO-USD",
-      "symbol": "LEO",
-      "name": "UNUS SED LEO",
-      "score": 64.0,
-      "label": "Hold",
       "category_score": null,
       "sector": null,
       "industry": null,
@@ -23540,7 +23518,7 @@
       "ticker": "PIEVERSE-USD",
       "symbol": "PIEVERSE",
       "name": "Pieverse",
-      "score": 63.0,
+      "score": 64.0,
       "label": "Hold",
       "category_score": null,
       "sector": null,
@@ -23548,10 +23526,21 @@
       "exchange": null
      },
      {
-      "ticker": "DGAI-USD",
-      "symbol": "DGAI",
-      "name": "DGrid AI",
-      "score": 61.0,
+      "ticker": "RITUAL-USD",
+      "symbol": "RITUAL",
+      "name": "Ritual",
+      "score": 64.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "LEO-USD",
+      "symbol": "LEO",
+      "name": "UNUS SED LEO",
+      "score": 63.0,
       "label": "Hold",
       "category_score": null,
       "sector": null,
@@ -23570,98 +23559,21 @@
       "exchange": null
      },
      {
-      "ticker": "BNB-USD",
-      "symbol": "BNB",
-      "name": "BNB",
-      "score": 60.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "BTC-USD",
-      "symbol": "BTC",
-      "name": "Bitcoin",
-      "score": 60.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
       "ticker": "WFI-USD",
       "symbol": "WFI",
       "name": "WeFi",
+      "score": 61.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "ALGO-USD",
+      "symbol": "ALGO",
+      "name": "Algorand",
       "score": 60.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "DRV35014-USD",
-      "symbol": "DRV",
-      "name": "Derive",
-      "score": 59.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "HYPE32196-USD",
-      "symbol": "HYPE",
-      "name": "Hyperliquid",
-      "score": 58.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "NEAR-USD",
-      "symbol": "NEAR",
-      "name": "NEAR Protocol",
-      "score": 58.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "ZEC-USD",
-      "symbol": "ZEC",
-      "name": "Zcash",
-      "score": 58.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "BDX-USD",
-      "symbol": "BDX",
-      "name": "Beldex",
-      "score": 57.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "CAP40531-USD",
-      "symbol": "CAP",
-      "name": "Cap",
-      "score": 57.0,
       "label": "Hold",
       "category_score": null,
       "sector": null,
@@ -23672,7 +23584,84 @@
       "ticker": "APEPE27048-USD",
       "symbol": "APEPE",
       "name": "Ape and Pepe",
-      "score": 56.0,
+      "score": 59.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "DGAI-USD",
+      "symbol": "DGAI",
+      "name": "DGrid AI",
+      "score": 59.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "BNB-USD",
+      "symbol": "BNB",
+      "name": "BNB",
+      "score": 58.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "BTC-USD",
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "score": 58.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "DRV35014-USD",
+      "symbol": "DRV",
+      "name": "Derive",
+      "score": 57.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "HYPE32196-USD",
+      "symbol": "HYPE",
+      "name": "Hyperliquid",
+      "score": 57.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "ZEC-USD",
+      "symbol": "ZEC",
+      "name": "Zcash",
+      "score": 57.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "BDX-USD",
+      "symbol": "BDX",
+      "name": "Beldex",
+      "score": 55.0,
       "label": "Hold",
       "category_score": null,
       "sector": null,
@@ -23683,7 +23672,18 @@
       "ticker": "ETH-USD",
       "symbol": "ETH",
       "name": "Ethereum",
-      "score": 56.0,
+      "score": 55.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "NEAR-USD",
+      "symbol": "NEAR",
+      "name": "NEAR Protocol",
+      "score": 55.0,
       "label": "Hold",
       "category_score": null,
       "sector": null,
@@ -23694,7 +23694,7 @@
       "ticker": "OKB-USD",
       "symbol": "OKB",
       "name": "OKB",
-      "score": 56.0,
+      "score": 54.0,
       "label": "Hold",
       "category_score": null,
       "sector": null,
@@ -24742,6 +24742,17 @@
       "exchange": "NasdaqGS"
      },
      {
+      "ticker": "HRB",
+      "symbol": "HRB",
+      "name": "H&R Block, Inc.",
+      "score": 70.0,
+      "label": "Buy",
+      "category_score": null,
+      "sector": "Consumer Cyclical",
+      "industry": "Personal Services",
+      "exchange": "NYSE"
+     },
+     {
       "ticker": "LCII",
       "symbol": "LCII",
       "name": "LCI Industries",
@@ -24761,17 +24772,6 @@
       "category_score": null,
       "sector": "Consumer Cyclical",
       "industry": "Internet Retail",
-      "exchange": "NYSE"
-     },
-     {
-      "ticker": "HRB",
-      "symbol": "HRB",
-      "name": "H&R Block, Inc.",
-      "score": 69.0,
-      "label": "Buy",
-      "category_score": null,
-      "sector": "Consumer Cyclical",
-      "industry": "Personal Services",
       "exchange": "NYSE"
      },
      {
@@ -24983,6 +24983,17 @@
       "exchange": "NYSE"
      },
      {
+      "ticker": "BWLP",
+      "symbol": "BWLP",
+      "name": "BW LPG Limited",
+      "score": 71.0,
+      "label": "Buy",
+      "category_score": null,
+      "sector": "Energy",
+      "industry": "Oil & Gas Midstream",
+      "exchange": "NYSE"
+     },
+     {
       "ticker": "TS",
       "symbol": "TS",
       "name": "Tenaris S.A.",
@@ -24991,17 +25002,6 @@
       "category_score": null,
       "sector": "Energy",
       "industry": "Oil & Gas Equipment & Services",
-      "exchange": "NYSE"
-     },
-     {
-      "ticker": "BWLP",
-      "symbol": "BWLP",
-      "name": "BW LPG Limited",
-      "score": 70.0,
-      "label": "Buy",
-      "category_score": null,
-      "sector": "Energy",
-      "industry": "Oil & Gas Midstream",
       "exchange": "NYSE"
      },
      {
@@ -26144,6 +26144,17 @@
       "exchange": "NYSE"
      },
      {
+      "ticker": "NWN",
+      "symbol": "NWN",
+      "name": "Northwest Natural Holding Company",
+      "score": 60.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": "Utilities",
+      "industry": "Utilities\u2014Regulated Gas",
+      "exchange": "NYSE"
+     },
+     {
       "ticker": "POR",
       "symbol": "POR",
       "name": "Portland General Electric Company",
@@ -26218,17 +26229,6 @@
       "category_score": null,
       "sector": "Utilities",
       "industry": "Utilities\u2014Regulated Electric",
-      "exchange": "NYSE"
-     },
-     {
-      "ticker": "NWN",
-      "symbol": "NWN",
-      "name": "Northwest Natural Holding Company",
-      "score": 58.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": "Utilities",
-      "industry": "Utilities\u2014Regulated Gas",
       "exchange": "NYSE"
      }
     ]
@@ -26659,6 +26659,17 @@
       "exchange": "Toronto"
      },
      {
+      "ticker": "CGI.TO",
+      "symbol": "CGI.TO",
+      "name": "Canadian General Investments Ord",
+      "score": 70.0,
+      "label": "Buy",
+      "category_score": 79.6,
+      "sector": "Financial Services",
+      "industry": "Asset Management",
+      "exchange": "Toronto"
+     },
+     {
       "ticker": "CCL-B.TO",
       "symbol": "CCL-B.TO",
       "name": "CCL Industries Inc.",
@@ -26678,17 +26689,6 @@
       "category_score": 79.3,
       "sector": "Consumer Cyclical",
       "industry": "Specialty Retail",
-      "exchange": "Toronto"
-     },
-     {
-      "ticker": "EFN.TO",
-      "symbol": "EFN.TO",
-      "name": "Element Fleet Management Corp.",
-      "score": 62.0,
-      "label": "Hold",
-      "category_score": 78.7,
-      "sector": "Industrials",
-      "industry": "Rental & Leasing Services",
       "exchange": "Toronto"
      }
     ]
@@ -26889,6 +26889,17 @@
       "exchange": "Toronto"
      },
      {
+      "ticker": "CGI.TO",
+      "symbol": "CGI.TO",
+      "name": "Canadian General Investments Ord",
+      "score": 70.0,
+      "label": "Buy",
+      "category_score": 71.5,
+      "sector": "Financial Services",
+      "industry": "Asset Management",
+      "exchange": "Toronto"
+     },
+     {
       "ticker": "MEQ.TO",
       "symbol": "MEQ.TO",
       "name": "Mainstreet Equity Corp.",
@@ -26908,17 +26919,6 @@
       "category_score": 71.2,
       "sector": "Real Estate",
       "industry": "REIT\u2014Retail",
-      "exchange": "Toronto"
-     },
-     {
-      "ticker": "CTC-A.TO",
-      "symbol": "CTC-A.TO",
-      "name": "Canadian Tire Corporation, Limited",
-      "score": 61.0,
-      "label": "Hold",
-      "category_score": 70.8,
-      "sector": "Consumer Cyclical",
-      "industry": "Specialty Retail",
       "exchange": "Toronto"
      }
     ]
@@ -27176,9 +27176,9 @@
       "ticker": "XLE",
       "symbol": "XLE",
       "name": "State Street Energy Select Sector SPDR ETF",
-      "score": 83.0,
+      "score": 84.0,
       "label": "Strong Buy",
-      "category_score": 83.0,
+      "category_score": 84.0,
       "sector": null,
       "industry": "Equity Energy",
       "exchange": "NYSEArca"
@@ -27258,6 +27258,17 @@
       "category_score": 79.0,
       "sector": null,
       "industry": "Derivative Income",
+      "exchange": "NYSEArca"
+     },
+     {
+      "ticker": "SPDW",
+      "symbol": "SPDW",
+      "name": "State Street SPDR Portfolio Developed World ex-US ETF",
+      "score": 79.0,
+      "label": "Buy",
+      "category_score": 79.0,
+      "sector": null,
+      "industry": "Foreign Large Blend",
       "exchange": "NYSEArca"
      },
      {
@@ -27349,17 +27360,6 @@
       "exchange": "NYSEArca"
      },
      {
-      "ticker": "SPDW",
-      "symbol": "SPDW",
-      "name": "State Street SPDR Portfolio Developed World ex-US ETF",
-      "score": 78.0,
-      "label": "Buy",
-      "category_score": 78.0,
-      "sector": null,
-      "industry": "Foreign Large Blend",
-      "exchange": "NYSEArca"
-     },
-     {
       "ticker": "VTV",
       "symbol": "VTV",
       "name": "Vanguard Morningstar Value ETF",
@@ -27371,15 +27371,15 @@
       "exchange": "NYSEArca"
      },
      {
-      "ticker": "VLUE",
-      "symbol": "VLUE",
-      "name": "iShares MSCI USA Value Factor ETF",
+      "ticker": "VEA",
+      "symbol": "VEA",
+      "name": "Vanguard FTSE Developed Markets Index Fund ETF Shares",
       "score": 77.0,
       "label": "Buy",
       "category_score": 77.0,
       "sector": null,
-      "industry": "Large Value",
-      "exchange": "Cboe US"
+      "industry": "Foreign Large Blend",
+      "exchange": "NYSEArca"
      }
     ]
    },
@@ -27412,17 +27412,6 @@
       "sector": null,
       "industry": "Ultrashort Bond",
       "exchange": "NYSEArca"
-     },
-     {
-      "ticker": "IGSB",
-      "symbol": "IGSB",
-      "name": "iShares 1-5 Year Investment Grade Corporate Bond ETF",
-      "score": 82.0,
-      "label": "Strong Buy",
-      "category_score": 82.0,
-      "sector": null,
-      "industry": "Short-Term Bond",
-      "exchange": "NasdaqGM"
      },
      {
       "ticker": "PULS",
@@ -27466,6 +27455,28 @@
       "category_score": 81.0,
       "sector": null,
       "industry": "Ultrashort Bond",
+      "exchange": "Cboe US"
+     },
+     {
+      "ticker": "IGSB",
+      "symbol": "IGSB",
+      "name": "iShares 1-5 Year Investment Grade Corporate Bond ETF",
+      "score": 81.0,
+      "label": "Strong Buy",
+      "category_score": 81.0,
+      "sector": null,
+      "industry": "Short-Term Bond",
+      "exchange": "NasdaqGM"
+     },
+     {
+      "ticker": "VCRM",
+      "symbol": "VCRM",
+      "name": "Vanguard Core Tax-Exempt Bond E",
+      "score": 81.0,
+      "label": "Strong Buy",
+      "category_score": 81.0,
+      "sector": null,
+      "industry": "Muni National Long",
       "exchange": "Cboe US"
      },
      {
@@ -27524,6 +27535,39 @@
       "exchange": "NasdaqGM"
      },
      {
+      "ticker": "JBND",
+      "symbol": "JBND",
+      "name": "Jpmorgan Active Bond ETF",
+      "score": 79.0,
+      "label": "Buy",
+      "category_score": 79.0,
+      "sector": null,
+      "industry": "Intermediate Core Bond",
+      "exchange": "NYSE"
+     },
+     {
+      "ticker": "LQDH",
+      "symbol": "LQDH",
+      "name": "iShares Interest Rate Hedged Corporate Bond ETF",
+      "score": 79.0,
+      "label": "Buy",
+      "category_score": 79.0,
+      "sector": null,
+      "industry": "Ultrashort Bond",
+      "exchange": "NYSEArca"
+     },
+     {
+      "ticker": "FLRN",
+      "symbol": "FLRN",
+      "name": "State Street SPDR Bloomberg Investment Grade Floating Rate ETF",
+      "score": 78.0,
+      "label": "Buy",
+      "category_score": 78.0,
+      "sector": null,
+      "industry": "Ultrashort Bond",
+      "exchange": "NYSEArca"
+     },
+     {
       "ticker": "IEF",
       "symbol": "IEF",
       "name": "iShares 7-10 Year Treasury Bond ETF",
@@ -27535,17 +27579,6 @@
       "exchange": "NasdaqGM"
      },
      {
-      "ticker": "JBND",
-      "symbol": "JBND",
-      "name": "Jpmorgan Active Bond ETF",
-      "score": 78.0,
-      "label": "Buy",
-      "category_score": 78.0,
-      "sector": null,
-      "industry": "Intermediate Core Bond",
-      "exchange": "NYSE"
-     },
-     {
       "ticker": "JPLD",
       "symbol": "JPLD",
       "name": "J P Morgan Exchange-Traded Fund Trust - Limited Duration Bond ETF",
@@ -27554,17 +27587,6 @@
       "category_score": 78.0,
       "sector": null,
       "industry": "Short-Term Bond",
-      "exchange": "NYSEArca"
-     },
-     {
-      "ticker": "LQDH",
-      "symbol": "LQDH",
-      "name": "iShares Interest Rate Hedged Corporate Bond ETF",
-      "score": 78.0,
-      "label": "Buy",
-      "category_score": 78.0,
-      "sector": null,
-      "industry": "Ultrashort Bond",
       "exchange": "NYSEArca"
      },
      {
@@ -27588,28 +27610,6 @@
       "sector": null,
       "industry": "Short Government",
       "exchange": "NYSEArca"
-     },
-     {
-      "ticker": "SKOR",
-      "symbol": "SKOR",
-      "name": "Northern Trust Credit-Scored US Corporate Bond ETF",
-      "score": 78.0,
-      "label": "Buy",
-      "category_score": 78.0,
-      "sector": null,
-      "industry": "Corporate Bond",
-      "exchange": "NasdaqGM"
-     },
-     {
-      "ticker": "VCSH",
-      "symbol": "VCSH",
-      "name": "Vanguard Short-Term Corporate Bond Index Fund ETF Shares",
-      "score": 78.0,
-      "label": "Buy",
-      "category_score": 78.0,
-      "sector": null,
-      "industry": "Short-Term Bond",
-      "exchange": "NasdaqGM"
      }
     ]
    },
@@ -27644,6 +27644,17 @@
       "exchange": "NYSEArca"
      },
      {
+      "ticker": "SPDW",
+      "symbol": "SPDW",
+      "name": "State Street SPDR Portfolio Developed World ex-US ETF",
+      "score": 79.0,
+      "label": "Buy",
+      "category_score": 100.0,
+      "sector": null,
+      "industry": "Foreign Large Blend",
+      "exchange": "NYSEArca"
+     },
+     {
       "ticker": "SCHO",
       "symbol": "SCHO",
       "name": "Schwab Short-Term U.S. Treasury ETF",
@@ -27652,17 +27663,6 @@
       "category_score": 100.0,
       "sector": null,
       "industry": "Short Government",
-      "exchange": "NYSEArca"
-     },
-     {
-      "ticker": "SPDW",
-      "symbol": "SPDW",
-      "name": "State Street SPDR Portfolio Developed World ex-US ETF",
-      "score": 78.0,
-      "label": "Buy",
-      "category_score": 100.0,
-      "sector": null,
-      "industry": "Foreign Large Blend",
       "exchange": "NYSEArca"
      },
      {
@@ -27710,6 +27710,17 @@
       "exchange": "NasdaqGM"
      },
      {
+      "ticker": "VEA",
+      "symbol": "VEA",
+      "name": "Vanguard FTSE Developed Markets Index Fund ETF Shares",
+      "score": 77.0,
+      "label": "Buy",
+      "category_score": 100.0,
+      "sector": null,
+      "industry": "Foreign Large Blend",
+      "exchange": "NYSEArca"
+     },
+     {
       "ticker": "VTIP",
       "symbol": "VTIP",
       "name": "Vanguard Short-Term Inflation-Protected Securities Index Fund ETF Shares",
@@ -27751,17 +27762,6 @@
       "category_score": 100.0,
       "sector": null,
       "industry": "Short Government",
-      "exchange": "NYSEArca"
-     },
-     {
-      "ticker": "VEA",
-      "symbol": "VEA",
-      "name": "Vanguard FTSE Developed Markets Index Fund ETF Shares",
-      "score": 76.0,
-      "label": "Buy",
-      "category_score": 100.0,
-      "sector": null,
-      "industry": "Foreign Large Blend",
       "exchange": "NYSEArca"
      },
      {
@@ -27831,14 +27831,14 @@
       "exchange": "NYSEArca"
      },
      {
-      "ticker": "BKLC",
-      "symbol": "BKLC",
-      "name": "BNY Mellon US Large Cap Core Equity ETF",
+      "ticker": "SCHZ",
+      "symbol": "SCHZ",
+      "name": "Schwab U.S. Aggregate Bond ETF",
       "score": 74.0,
       "label": "Buy",
       "category_score": 100.0,
       "sector": null,
-      "industry": "Large Blend",
+      "industry": "Intermediate Core Bond",
       "exchange": "NYSEArca"
      }
     ]
@@ -27899,7 +27899,7 @@
       "ticker": "CHPY",
       "symbol": "CHPY",
       "name": "YieldMax Semiconductor Portfolio Option Income ETF",
-      "score": 51.0,
+      "score": 50.0,
       "label": "Hold",
       "category_score": 100.0,
       "sector": null,
@@ -27921,23 +27921,12 @@
       "ticker": "FLTW",
       "symbol": "FLTW",
       "name": "Franklin FTSE Taiwan ETF",
-      "score": 68.0,
+      "score": 67.0,
       "label": "Buy",
       "category_score": 99.6,
       "sector": null,
       "industry": "Greater China Region",
       "exchange": "NYSEArca"
-     },
-     {
-      "ticker": "PIT",
-      "symbol": "PIT",
-      "name": "VanEck Commodity Strategy ETF",
-      "score": 68.0,
-      "label": "Buy",
-      "category_score": 99.6,
-      "sector": null,
-      "industry": "Commodities Broad Basket",
-      "exchange": "Cboe US"
      },
      {
       "ticker": "SFLO",
@@ -27965,7 +27954,7 @@
       "ticker": "BNO",
       "symbol": "BNO",
       "name": "United States Brent Oil Fund, LP",
-      "score": 53.0,
+      "score": 52.0,
       "label": "Hold",
       "category_score": 99.6,
       "sector": null,
@@ -27984,17 +27973,6 @@
       "exchange": "NYSE"
      },
      {
-      "ticker": "EMEQ",
-      "symbol": "EMEQ",
-      "name": "Nomura Focused Emerging Markets Equity ETF",
-      "score": 50.0,
-      "label": "Hold",
-      "category_score": 99.6,
-      "sector": null,
-      "industry": "Diversified Emerging Mkts",
-      "exchange": "NasdaqGM"
-     },
-     {
       "ticker": "VLUE",
       "symbol": "VLUE",
       "name": "iShares MSCI USA Value Factor ETF",
@@ -28011,7 +27989,7 @@
       "name": "Freedom 100 Emerging Markets ETF",
       "score": 59.0,
       "label": "Hold",
-      "category_score": 98.4,
+      "category_score": 99.0,
       "sector": null,
       "industry": "Diversified Emerging Mkts",
       "exchange": "Cboe US"
@@ -28050,6 +28028,17 @@
       "exchange": "Cboe US"
      },
      {
+      "ticker": "XLE",
+      "symbol": "XLE",
+      "name": "State Street Energy Select Sector SPDR ETF",
+      "score": 84.0,
+      "label": "Strong Buy",
+      "category_score": 97.7,
+      "sector": null,
+      "industry": "Equity Energy",
+      "exchange": "NYSEArca"
+     },
+     {
       "ticker": "GCOW",
       "symbol": "GCOW",
       "name": "Pacer Global Cash Cows Dividend ETF",
@@ -28070,6 +28059,17 @@
       "sector": null,
       "industry": "Mid-Cap Blend",
       "exchange": "Cboe US"
+     },
+     {
+      "ticker": "PWB",
+      "symbol": "PWB",
+      "name": "Invesco Large Cap Growth ETF",
+      "score": 61.0,
+      "label": "Hold",
+      "category_score": 97.4,
+      "sector": null,
+      "industry": "Large Growth",
+      "exchange": "NYSEArca"
      }
     ]
    },
@@ -28140,7 +28140,7 @@
       "ticker": "NHYB",
       "symbol": "NHYB",
       "name": "Nuveen High Yield Corporate Bond ETF",
-      "score": 74.0,
+      "score": 73.0,
       "label": "Buy",
       "category_score": 100.0,
       "sector": null,
@@ -28236,14 +28236,14 @@
       "exchange": "Cboe US"
      },
      {
-      "ticker": "JEPI",
-      "symbol": "JEPI",
-      "name": "JPMorgan Equity Premium Income ETF",
+      "ticker": "BCI",
+      "symbol": "BCI",
+      "name": "abrdn Bloomberg All Commodity Strategy K-1 Free ETF",
       "score": 65.0,
       "label": "Buy",
       "category_score": 100.0,
       "sector": null,
-      "industry": "Derivative Income",
+      "industry": "Commodities Broad Basket",
       "exchange": "NYSEArca"
      },
      {
@@ -28258,17 +28258,6 @@
       "exchange": "NYSEArca"
      },
      {
-      "ticker": "BCI",
-      "symbol": "BCI",
-      "name": "abrdn Bloomberg All Commodity Strategy K-1 Free ETF",
-      "score": 64.0,
-      "label": "Hold",
-      "category_score": 100.0,
-      "sector": null,
-      "industry": "Commodities Broad Basket",
-      "exchange": "NYSEArca"
-     },
-     {
       "ticker": "HYBL",
       "symbol": "HYBL",
       "name": "State Street Blackstone High Income ETF",
@@ -28278,6 +28267,17 @@
       "sector": null,
       "industry": "High Yield Bond",
       "exchange": "Cboe US"
+     },
+     {
+      "ticker": "JEPI",
+      "symbol": "JEPI",
+      "name": "JPMorgan Equity Premium Income ETF",
+      "score": 64.0,
+      "label": "Hold",
+      "category_score": 100.0,
+      "sector": null,
+      "industry": "Derivative Income",
+      "exchange": "NYSEArca"
      },
      {
       "ticker": "EFAA",
@@ -28466,21 +28466,10 @@
       "exchange": "NYSEArca"
      },
      {
-      "ticker": "SGOV",
-      "symbol": "SGOV",
-      "name": "iShares 0-3 Month Treasury Bond ETF",
-      "score": 71.0,
-      "label": "Buy",
-      "category_score": 99.9,
-      "sector": null,
-      "industry": "Ultrashort Bond",
-      "exchange": "NYSE"
-     },
-     {
       "ticker": "TFLO",
       "symbol": "TFLO",
       "name": "iShares Treasury Floating Rate Bond ETF",
-      "score": 71.0,
+      "score": 72.0,
       "label": "Buy",
       "category_score": 99.9,
       "sector": null,
@@ -28491,12 +28480,23 @@
       "ticker": "MYCH",
       "symbol": "MYCH",
       "name": "State Street My2028 Corporate Bond ETF",
-      "score": 70.0,
+      "score": 71.0,
       "label": "Buy",
       "category_score": 99.9,
       "sector": null,
       "industry": "Target Maturity",
       "exchange": "NasdaqGM"
+     },
+     {
+      "ticker": "SGOV",
+      "symbol": "SGOV",
+      "name": "iShares 0-3 Month Treasury Bond ETF",
+      "score": 71.0,
+      "label": "Buy",
+      "category_score": 99.9,
+      "sector": null,
+      "industry": "Ultrashort Bond",
+      "exchange": "NYSE"
      },
      {
       "ticker": "CLIP",
@@ -28779,7 +28779,7 @@
       "name": "Atour Lifestyle Holdings Limited",
       "score": 82.0,
       "label": "Strong Buy",
-      "category_score": 82.0,
+      "category_score": 81.9,
       "sector": "Consumer Cyclical",
       "industry": "Lodging",
       "exchange": "NasdaqGS"
@@ -28790,9 +28790,20 @@
       "name": "RLX Technology Inc.",
       "score": 65.0,
       "label": "Buy",
-      "category_score": 77.0,
+      "category_score": 77.1,
       "sector": "Consumer Defensive",
       "industry": "Tobacco",
+      "exchange": "NYSE"
+     },
+     {
+      "ticker": "CXW",
+      "symbol": "CXW",
+      "name": "CoreCivic, Inc.",
+      "score": 78.0,
+      "label": "Buy",
+      "category_score": 77.0,
+      "sector": "Industrials",
+      "industry": "Security & Protection Services",
       "exchange": "NYSE"
      },
      {
@@ -28818,23 +28829,12 @@
       "exchange": "NasdaqGS"
      },
      {
-      "ticker": "TSM",
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor Manufacturing Company Limited",
-      "score": 61.0,
-      "label": "Hold",
-      "category_score": 76.0,
-      "sector": "Technology",
-      "industry": "Semiconductors",
-      "exchange": "NYSE"
-     },
-     {
       "ticker": "NTES",
       "symbol": "NTES",
       "name": "NetEase, Inc.",
       "score": 77.0,
       "label": "Buy",
-      "category_score": 75.6,
+      "category_score": 75.7,
       "sector": "Communication Services",
       "industry": "Electronic Gaming & Multimedia",
       "exchange": "NasdaqGS"
@@ -28845,7 +28845,7 @@
       "name": "Arista Networks, Inc.",
       "score": 65.0,
       "label": "Buy",
-      "category_score": 75.4,
+      "category_score": 75.5,
       "sector": "Technology",
       "industry": "Computer Hardware",
       "exchange": "NYSE"
@@ -28856,7 +28856,7 @@
       "name": "Broadcom Inc.",
       "score": 57.0,
       "label": "Hold",
-      "category_score": 75.3,
+      "category_score": 75.4,
       "sector": "Technology",
       "industry": "Semiconductors",
       "exchange": "NasdaqGS"
@@ -28933,9 +28933,20 @@
       "name": "Amphenol Corporation",
       "score": 61.0,
       "label": "Hold",
-      "category_score": 73.1,
+      "category_score": 73.2,
       "sector": "Technology",
       "industry": "Electronic Components",
+      "exchange": "NYSE"
+     },
+     {
+      "ticker": "BABA",
+      "symbol": "BABA",
+      "name": "Alibaba Group Holding Limited",
+      "score": 60.0,
+      "label": "Hold",
+      "category_score": 73.0,
+      "sector": "Consumer Cyclical",
+      "industry": "Internet Retail",
       "exchange": "NYSE"
      },
      {
@@ -28950,23 +28961,12 @@
       "exchange": "NasdaqGS"
      },
      {
-      "ticker": "BABA",
-      "symbol": "BABA",
-      "name": "Alibaba Group Holding Limited",
-      "score": 60.0,
-      "label": "Hold",
-      "category_score": 73.0,
-      "sector": "Consumer Cyclical",
-      "industry": "Internet Retail",
-      "exchange": "NYSE"
-     },
-     {
       "ticker": "EDU",
       "symbol": "EDU",
       "name": "New Oriental Education & Technology Group Inc.",
       "score": 68.0,
       "label": "Buy",
-      "category_score": 72.8,
+      "category_score": 72.9,
       "sector": "Consumer Defensive",
       "industry": "Education & Training Services",
       "exchange": "NYSE"
@@ -28977,7 +28977,7 @@
       "name": "SK hynix Inc.",
       "score": 52.0,
       "label": "Hold",
-      "category_score": 72.6,
+      "category_score": 72.7,
       "sector": "Technology",
       "industry": "Semiconductors",
       "exchange": "NasdaqGS"
@@ -28988,7 +28988,7 @@
       "name": "ZTO Express (Cayman) Inc.",
       "score": 82.0,
       "label": "Strong Buy",
-      "category_score": 72.5,
+      "category_score": 72.6,
       "sector": "Industrials",
       "industry": "Integrated Freight & Logistics",
       "exchange": "NYSE"
@@ -29031,7 +29031,7 @@
       "name": "Silicon Motion Technology Corporation",
       "score": 46.0,
       "label": "Hold",
-      "category_score": 93.9,
+      "category_score": 94.0,
       "sector": "Technology",
       "industry": "Semiconductors",
       "exchange": "NasdaqGS"
@@ -29042,7 +29042,7 @@
       "name": "Broadcom Inc.",
       "score": 57.0,
       "label": "Hold",
-      "category_score": 93.7,
+      "category_score": 93.8,
       "sector": "Technology",
       "industry": "Semiconductors",
       "exchange": "NasdaqGS"
@@ -29053,7 +29053,7 @@
       "name": "AnaptysBio, Inc.",
       "score": 45.0,
       "label": "Hold",
-      "category_score": 93.7,
+      "category_score": 93.8,
       "sector": "Healthcare",
       "industry": "Biotechnology",
       "exchange": "NasdaqGS"
@@ -29064,7 +29064,7 @@
       "name": "SK hynix Inc.",
       "score": 52.0,
       "label": "Hold",
-      "category_score": 93.2,
+      "category_score": 93.3,
       "sector": "Technology",
       "industry": "Semiconductors",
       "exchange": "NasdaqGS"
@@ -29075,7 +29075,7 @@
       "name": "Grab Holdings Limited",
       "score": 49.0,
       "label": "Hold",
-      "category_score": 92.6,
+      "category_score": 92.7,
       "sector": "Technology",
       "industry": "Software\u2014Application",
       "exchange": "NasdaqGS"
@@ -29103,6 +29103,17 @@
       "exchange": "NasdaqGS"
      },
      {
+      "ticker": "AMD",
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "score": 47.0,
+      "label": "Hold",
+      "category_score": 91.5,
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "exchange": "NasdaqGS"
+     },
+     {
       "ticker": "WDC",
       "symbol": "WDC",
       "name": "Western Digital Corporation",
@@ -29125,28 +29136,6 @@
       "exchange": "NYSE"
      },
      {
-      "ticker": "AMD",
-      "symbol": "AMD",
-      "name": "Advanced Micro Devices, Inc.",
-      "score": 47.0,
-      "label": "Hold",
-      "category_score": 91.4,
-      "sector": "Technology",
-      "industry": "Semiconductors",
-      "exchange": "NasdaqGS"
-     },
-     {
-      "ticker": "TSM",
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor Manufacturing Company Limited",
-      "score": 61.0,
-      "label": "Hold",
-      "category_score": 91.0,
-      "sector": "Technology",
-      "industry": "Semiconductors",
-      "exchange": "NYSE"
-     },
-     {
       "ticker": "ASML",
       "symbol": "ASML",
       "name": "ASML Holding N.V.",
@@ -29163,7 +29152,7 @@
       "name": "Vertiv Holdings Co",
       "score": 47.0,
       "label": "Hold",
-      "category_score": 90.5,
+      "category_score": 90.6,
       "sector": "Industrials",
       "industry": "Electrical Equipment & Parts",
       "exchange": "NYSE"
@@ -29185,7 +29174,7 @@
       "name": "Sandisk Corporation",
       "score": 54.0,
       "label": "Hold",
-      "category_score": 89.9,
+      "category_score": 89.6,
       "sector": "Technology",
       "industry": "Computer Hardware",
       "exchange": "NasdaqGS"
@@ -29196,7 +29185,7 @@
       "name": "Lam Research Corporation",
       "score": 47.0,
       "label": "Hold",
-      "category_score": 89.4,
+      "category_score": 89.5,
       "sector": "Technology",
       "industry": "Semiconductor Equipment & Materials",
       "exchange": "NasdaqGS"
@@ -29207,7 +29196,7 @@
       "name": "RLX Technology Inc.",
       "score": 65.0,
       "label": "Buy",
-      "category_score": 89.1,
+      "category_score": 89.2,
       "sector": "Consumer Defensive",
       "industry": "Tobacco",
       "exchange": "NYSE"
@@ -29221,6 +29210,17 @@
       "category_score": 88.8,
       "sector": "Technology",
       "industry": "Semiconductors",
+      "exchange": "NasdaqGS"
+     },
+     {
+      "ticker": "AMAT",
+      "symbol": "AMAT",
+      "name": "Applied Materials, Inc.",
+      "score": 52.0,
+      "label": "Hold",
+      "category_score": 88.5,
+      "sector": "Technology",
+      "industry": "Semiconductor Equipment & Materials",
       "exchange": "NasdaqGS"
      }
     ]
@@ -30209,6 +30209,28 @@
       "exchange": "NYSE"
      },
      {
+      "ticker": "DSGR",
+      "symbol": "DSGR",
+      "name": "Distribution Solutions Group, Inc.",
+      "score": 58.0,
+      "label": "Hold",
+      "category_score": 100.0,
+      "sector": "Industrials",
+      "industry": "Industrial Distribution",
+      "exchange": "NasdaqGS"
+     },
+     {
+      "ticker": "PSNL",
+      "symbol": "PSNL",
+      "name": "Personalis, Inc.",
+      "score": 58.0,
+      "label": "Hold",
+      "category_score": 100.0,
+      "sector": "Healthcare",
+      "industry": "Diagnostics & Research",
+      "exchange": "NasdaqGM"
+     },
+     {
       "ticker": "CHCO",
       "symbol": "CHCO",
       "name": "City Holding Company",
@@ -30349,28 +30371,6 @@
       "category_score": 96.3,
       "sector": "Financial Services",
       "industry": "Insurance\u2014Property & Casualty",
-      "exchange": "NYSE"
-     },
-     {
-      "ticker": "SWX",
-      "symbol": "SWX",
-      "name": "Southwest Gas Holdings, Inc.",
-      "score": 67.0,
-      "label": "Buy",
-      "category_score": 96.1,
-      "sector": "Utilities",
-      "industry": "Utilities\u2014Regulated Gas",
-      "exchange": "NYSE"
-     },
-     {
-      "ticker": "AWR",
-      "symbol": "AWR",
-      "name": "American States Water Company",
-      "score": 71.0,
-      "label": "Buy",
-      "category_score": 95.7,
-      "sector": "Utilities",
-      "industry": "Utilities\u2014Regulated Water",
       "exchange": "NYSE"
      }
     ]
@@ -30617,7 +30617,7 @@
       "ticker": "MOW40986-USD",
       "symbol": "MOW",
       "name": "MowCat",
-      "score": 86.0,
+      "score": 87.0,
       "label": "Strong Buy",
       "category_score": null,
       "sector": null,
@@ -30628,19 +30628,8 @@
       "ticker": "JST-USD",
       "symbol": "JST",
       "name": "JUST",
-      "score": 83.0,
+      "score": 82.0,
       "label": "Strong Buy",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "RITUAL-USD",
-      "symbol": "RITUAL",
-      "name": "Ritual",
-      "score": 68.0,
-      "label": "Buy",
       "category_score": null,
       "sector": null,
       "industry": null,
@@ -30650,19 +30639,8 @@
       "ticker": "TRX-USD",
       "symbol": "TRX",
       "name": "TRON",
-      "score": 68.0,
+      "score": 69.0,
       "label": "Buy",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "LEO-USD",
-      "symbol": "LEO",
-      "name": "UNUS SED LEO",
-      "score": 64.0,
-      "label": "Hold",
       "category_score": null,
       "sector": null,
       "industry": null,
@@ -30672,7 +30650,7 @@
       "ticker": "PIEVERSE-USD",
       "symbol": "PIEVERSE",
       "name": "Pieverse",
-      "score": 63.0,
+      "score": 64.0,
       "label": "Hold",
       "category_score": null,
       "sector": null,
@@ -30680,10 +30658,21 @@
       "exchange": null
      },
      {
-      "ticker": "DGAI-USD",
-      "symbol": "DGAI",
-      "name": "DGrid AI",
-      "score": 61.0,
+      "ticker": "RITUAL-USD",
+      "symbol": "RITUAL",
+      "name": "Ritual",
+      "score": 64.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "LEO-USD",
+      "symbol": "LEO",
+      "name": "UNUS SED LEO",
+      "score": 63.0,
       "label": "Hold",
       "category_score": null,
       "sector": null,
@@ -30702,98 +30691,21 @@
       "exchange": null
      },
      {
-      "ticker": "BNB-USD",
-      "symbol": "BNB",
-      "name": "BNB",
-      "score": 60.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "BTC-USD",
-      "symbol": "BTC",
-      "name": "Bitcoin",
-      "score": 60.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
       "ticker": "WFI-USD",
       "symbol": "WFI",
       "name": "WeFi",
+      "score": 61.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "ALGO-USD",
+      "symbol": "ALGO",
+      "name": "Algorand",
       "score": 60.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "DRV35014-USD",
-      "symbol": "DRV",
-      "name": "Derive",
-      "score": 59.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "HYPE32196-USD",
-      "symbol": "HYPE",
-      "name": "Hyperliquid",
-      "score": 58.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "NEAR-USD",
-      "symbol": "NEAR",
-      "name": "NEAR Protocol",
-      "score": 58.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "ZEC-USD",
-      "symbol": "ZEC",
-      "name": "Zcash",
-      "score": 58.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "BDX-USD",
-      "symbol": "BDX",
-      "name": "Beldex",
-      "score": 57.0,
-      "label": "Hold",
-      "category_score": null,
-      "sector": null,
-      "industry": null,
-      "exchange": null
-     },
-     {
-      "ticker": "CAP40531-USD",
-      "symbol": "CAP",
-      "name": "Cap",
-      "score": 57.0,
       "label": "Hold",
       "category_score": null,
       "sector": null,
@@ -30804,7 +30716,84 @@
       "ticker": "APEPE27048-USD",
       "symbol": "APEPE",
       "name": "Ape and Pepe",
-      "score": 56.0,
+      "score": 59.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "DGAI-USD",
+      "symbol": "DGAI",
+      "name": "DGrid AI",
+      "score": 59.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "BNB-USD",
+      "symbol": "BNB",
+      "name": "BNB",
+      "score": 58.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "BTC-USD",
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "score": 58.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "DRV35014-USD",
+      "symbol": "DRV",
+      "name": "Derive",
+      "score": 57.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "HYPE32196-USD",
+      "symbol": "HYPE",
+      "name": "Hyperliquid",
+      "score": 57.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "ZEC-USD",
+      "symbol": "ZEC",
+      "name": "Zcash",
+      "score": 57.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "BDX-USD",
+      "symbol": "BDX",
+      "name": "Beldex",
+      "score": 55.0,
       "label": "Hold",
       "category_score": null,
       "sector": null,
@@ -30815,7 +30804,18 @@
       "ticker": "ETH-USD",
       "symbol": "ETH",
       "name": "Ethereum",
-      "score": 56.0,
+      "score": 55.0,
+      "label": "Hold",
+      "category_score": null,
+      "sector": null,
+      "industry": null,
+      "exchange": null
+     },
+     {
+      "ticker": "NEAR-USD",
+      "symbol": "NEAR",
+      "name": "NEAR Protocol",
+      "score": 55.0,
       "label": "Hold",
       "category_score": null,
       "sector": null,
@@ -30826,7 +30826,7 @@
       "ticker": "OKB-USD",
       "symbol": "OKB",
       "name": "OKB",
-      "score": 56.0,
+      "score": 54.0,
       "label": "Hold",
       "category_score": null,
       "sector": null,
@@ -33013,6 +33013,17 @@
       "exchange": "NYSE"
      },
      {
+      "ticker": "WMK",
+      "symbol": "WMK",
+      "name": "Weis Markets, Inc.",
+      "score": 73.0,
+      "label": "Buy",
+      "category_score": null,
+      "sector": "Consumer Defensive",
+      "industry": "Grocery Stores",
+      "exchange": "NYSE"
+     },
+     {
       "ticker": "COST",
       "symbol": "COST",
       "name": "Costco Wholesale Corporation",
@@ -33121,17 +33132,6 @@
       "sector": "Consumer Defensive",
       "industry": "Beverages\u2014Wineries & Distilleries",
       "exchange": "NYSE"
-     },
-     {
-      "ticker": "COCO",
-      "symbol": "COCO",
-      "name": "The Vita Coco Company, Inc.",
-      "score": 67.0,
-      "label": "Buy",
-      "category_score": null,
-      "sector": "Consumer Defensive",
-      "industry": "Beverages\u2014Non-Alcoholic",
-      "exchange": "NasdaqGS"
      }
     ]
    },
@@ -33440,6 +33440,28 @@
       "exchange": "Toronto"
      },
      {
+      "ticker": "WPK.TO",
+      "symbol": "WPK.TO",
+      "name": "Winpak Ltd.",
+      "score": 80.0,
+      "label": "Strong Buy",
+      "category_score": null,
+      "sector": "Consumer Cyclical",
+      "industry": "Packaging & Containers",
+      "exchange": "Toronto"
+     },
+     {
+      "ticker": "CGI.TO",
+      "symbol": "CGI.TO",
+      "name": "Canadian General Investments Ord",
+      "score": 79.0,
+      "label": "Buy",
+      "category_score": null,
+      "sector": "Financial Services",
+      "industry": "Asset Management",
+      "exchange": "Toronto"
+     },
+     {
       "ticker": "ONEX.TO",
       "symbol": "ONEX.TO",
       "name": "Onex Corporation",
@@ -33569,28 +33591,6 @@
       "category_score": null,
       "sector": "Basic Materials",
       "industry": "Gold",
-      "exchange": "Toronto"
-     },
-     {
-      "ticker": "KXS.TO",
-      "symbol": "KXS.TO",
-      "name": "Kinaxis Inc.",
-      "score": 74.0,
-      "label": "Buy",
-      "category_score": null,
-      "sector": "Technology",
-      "industry": "Software\u2014Application",
-      "exchange": "Toronto"
-     },
-     {
-      "ticker": "MRU.TO",
-      "symbol": "MRU.TO",
-      "name": "Metro Inc.",
-      "score": 74.0,
-      "label": "Buy",
-      "category_score": null,
-      "sector": "Consumer Defensive",
-      "industry": "Grocery Stores",
       "exchange": "Toronto"
      }
     ]
@@ -34010,6 +34010,17 @@
       "exchange": "Toronto"
      },
      {
+      "ticker": "CGI.TO",
+      "symbol": "CGI.TO",
+      "name": "Canadian General Investments Ord",
+      "score": 79.0,
+      "label": "Buy",
+      "category_score": 71.5,
+      "sector": "Financial Services",
+      "industry": "Asset Management",
+      "exchange": "Toronto"
+     },
+     {
       "ticker": "MEQ.TO",
       "symbol": "MEQ.TO",
       "name": "Mainstreet Equity Corp.",
@@ -34040,17 +34051,6 @@
       "category_score": 70.8,
       "sector": "Consumer Cyclical",
       "industry": "Specialty Retail",
-      "exchange": "Toronto"
-     },
-     {
-      "ticker": "TECK-B.TO",
-      "symbol": "TECK-B.TO",
-      "name": "Teck Resources Limited",
-      "score": 61.0,
-      "label": "Hold",
-      "category_score": 70.7,
-      "sector": "Basic Materials",
-      "industry": "Copper",
       "exchange": "Toronto"
      }
     ]
@@ -34308,9 +34308,9 @@
       "ticker": "XLE",
       "symbol": "XLE",
       "name": "State Street Energy Select Sector SPDR ETF",
-      "score": 83.0,
+      "score": 84.0,
       "label": "Strong Buy",
-      "category_score": 83.0,
+      "category_score": 84.0,
       "sector": null,
       "industry": "Equity Energy",
       "exchange": "NYSEArca"
@@ -34390,6 +34390,17 @@
       "category_score": 79.0,
       "sector": null,
       "industry": "Derivative Income",
+      "exchange": "NYSEArca"
+     },
+     {
+      "ticker": "SPDW",
+      "symbol": "SPDW",
+      "name": "State Street SPDR Portfolio Developed World ex-US ETF",
+      "score": 79.0,
+      "label": "Buy",
+      "category_score": 79.0,
+      "sector": null,
+      "industry": "Foreign Large Blend",
       "exchange": "NYSEArca"
      },
      {
@@ -34481,17 +34492,6 @@
       "exchange": "NYSEArca"
      },
      {
-      "ticker": "SPDW",
-      "symbol": "SPDW",
-      "name": "State Street SPDR Portfolio Developed World ex-US ETF",
-      "score": 78.0,
-      "label": "Buy",
-      "category_score": 78.0,
-      "sector": null,
-      "industry": "Foreign Large Blend",
-      "exchange": "NYSEArca"
-     },
-     {
       "ticker": "VTV",
       "symbol": "VTV",
       "name": "Vanguard Morningstar Value ETF",
@@ -34503,15 +34503,15 @@
       "exchange": "NYSEArca"
      },
      {
-      "ticker": "VLUE",
-      "symbol": "VLUE",
-      "name": "iShares MSCI USA Value Factor ETF",
+      "ticker": "VEA",
+      "symbol": "VEA",
+      "name": "Vanguard FTSE Developed Markets Index Fund ETF Shares",
       "score": 77.0,
       "label": "Buy",
       "category_score": 77.0,
       "sector": null,
-      "industry": "Large Value",
-      "exchange": "Cboe US"
+      "industry": "Foreign Large Blend",
+      "exchange": "NYSEArca"
      }
     ]
    },
@@ -34544,17 +34544,6 @@
       "sector": null,
       "industry": "Ultrashort Bond",
       "exchange": "NYSEArca"
-     },
-     {
-      "ticker": "IGSB",
-      "symbol": "IGSB",
-      "name": "iShares 1-5 Year Investment Grade Corporate Bond ETF",
-      "score": 82.0,
-      "label": "Strong Buy",
-      "category_score": 82.0,
-      "sector": null,
-      "industry": "Short-Term Bond",
-      "exchange": "NasdaqGM"
      },
      {
       "ticker": "PULS",
@@ -34598,6 +34587,28 @@
       "category_score": 81.0,
       "sector": null,
       "industry": "Ultrashort Bond",
+      "exchange": "Cboe US"
+     },
+     {
+      "ticker": "IGSB",
+      "symbol": "IGSB",
+      "name": "iShares 1-5 Year Investment Grade Corporate Bond ETF",
+      "score": 81.0,
+      "label": "Strong Buy",
+      "category_score": 81.0,
+      "sector": null,
+      "industry": "Short-Term Bond",
+      "exchange": "NasdaqGM"
+     },
+     {
+      "ticker": "VCRM",
+      "symbol": "VCRM",
+      "name": "Vanguard Core Tax-Exempt Bond E",
+      "score": 81.0,
+      "label": "Strong Buy",
+      "category_score": 81.0,
+      "sector": null,
+      "industry": "Muni National Long",
       "exchange": "Cboe US"
      },
      {
@@ -34656,6 +34667,39 @@
       "exchange": "NasdaqGM"
      },
      {
+      "ticker": "JBND",
+      "symbol": "JBND",
+      "name": "Jpmorgan Active Bond ETF",
+      "score": 79.0,
+      "label": "Buy",
+      "category_score": 79.0,
+      "sector": null,
+      "industry": "Intermediate Core Bond",
+      "exchange": "NYSE"
+     },
+     {
+      "ticker": "LQDH",
+      "symbol": "LQDH",
+      "name": "iShares Interest Rate Hedged Corporate Bond ETF",
+      "score": 79.0,
+      "label": "Buy",
+      "category_score": 79.0,
+      "sector": null,
+      "industry": "Ultrashort Bond",
+      "exchange": "NYSEArca"
+     },
+     {
+      "ticker": "FLRN",
+      "symbol": "FLRN",
+      "name": "State Street SPDR Bloomberg Investment Grade Floating Rate ETF",
+      "score": 78.0,
+      "label": "Buy",
+      "category_score": 78.0,
+      "sector": null,
+      "industry": "Ultrashort Bond",
+      "exchange": "NYSEArca"
+     },
+     {
       "ticker": "IEF",
       "symbol": "IEF",
       "name": "iShares 7-10 Year Treasury Bond ETF",
@@ -34667,17 +34711,6 @@
       "exchange": "NasdaqGM"
      },
      {
-      "ticker": "JBND",
-      "symbol": "JBND",
-      "name": "Jpmorgan Active Bond ETF",
-      "score": 78.0,
-      "label": "Buy",
-      "category_score": 78.0,
-      "sector": null,
-      "industry": "Intermediate Core Bond",
-      "exchange": "NYSE"
-     },
-     {
       "ticker": "JPLD",
       "symbol": "JPLD",
       "name": "J P Morgan Exchange-Traded Fund Trust - Limited Duration Bond ETF",
@@ -34686,17 +34719,6 @@
       "category_score": 78.0,
       "sector": null,
       "industry": "Short-Term Bond",
-      "exchange": "NYSEArca"
-     },
-     {
-      "ticker": "LQDH",
-      "symbol": "LQDH",
-      "name": "iShares Interest Rate Hedged Corporate Bond ETF",
-      "score": 78.0,
-      "label": "Buy",
-      "category_score": 78.0,
-      "sector": null,
-      "industry": "Ultrashort Bond",
       "exchange": "NYSEArca"
      },
      {
@@ -34720,28 +34742,6 @@
       "sector": null,
       "industry": "Short Government",
       "exchange": "NYSEArca"
-     },
-     {
-      "ticker": "SKOR",
-      "symbol": "SKOR",
-      "name": "Northern Trust Credit-Scored US Corporate Bond ETF",
-      "score": 78.0,
-      "label": "Buy",
-      "category_score": 78.0,
-      "sector": null,
-      "industry": "Corporate Bond",
-      "exchange": "NasdaqGM"
-     },
-     {
-      "ticker": "VCSH",
-      "symbol": "VCSH",
-      "name": "Vanguard Short-Term Corporate Bond Index Fund ETF Shares",
-      "score": 78.0,
-      "label": "Buy",
-      "category_score": 78.0,
-      "sector": null,
-      "industry": "Short-Term Bond",
-      "exchange": "NasdaqGM"
      }
     ]
    },
@@ -34776,6 +34776,17 @@
       "exchange": "NYSEArca"
      },
      {
+      "ticker": "SPDW",
+      "symbol": "SPDW",
+      "name": "State Street SPDR Portfolio Developed World ex-US ETF",
+      "score": 79.0,
+      "label": "Buy",
+      "category_score": 100.0,
+      "sector": null,
+      "industry": "Foreign Large Blend",
+      "exchange": "NYSEArca"
+     },
+     {
       "ticker": "SCHO",
       "symbol": "SCHO",
       "name": "Schwab Short-Term U.S. Treasury ETF",
@@ -34784,17 +34795,6 @@
       "category_score": 100.0,
       "sector": null,
       "industry": "Short Government",
-      "exchange": "NYSEArca"
-     },
-     {
-      "ticker": "SPDW",
-      "symbol": "SPDW",
-      "name": "State Street SPDR Portfolio Developed World ex-US ETF",
-      "score": 78.0,
-      "label": "Buy",
-      "category_score": 100.0,
-      "sector": null,
-      "industry": "Foreign Large Blend",
       "exchange": "NYSEArca"
      },
      {
@@ -34842,6 +34842,17 @@
       "exchange": "NasdaqGM"
      },
      {
+      "ticker": "VEA",
+      "symbol": "VEA",
+      "name": "Vanguard FTSE Developed Markets Index Fund ETF Shares",
+      "score": 77.0,
+      "label": "Buy",
+      "category_score": 100.0,
+      "sector": null,
+      "industry": "Foreign Large Blend",
+      "exchange": "NYSEArca"
+     },
+     {
       "ticker": "VTIP",
       "symbol": "VTIP",
       "name": "Vanguard Short-Term Inflation-Protected Securities Index Fund ETF Shares",
@@ -34883,17 +34894,6 @@
       "category_score": 100.0,
       "sector": null,
       "industry": "Short Government",
-      "exchange": "NYSEArca"
-     },
-     {
-      "ticker": "VEA",
-      "symbol": "VEA",
-      "name": "Vanguard FTSE Developed Markets Index Fund ETF Shares",
-      "score": 76.0,
-      "label": "Buy",
-      "category_score": 100.0,
-      "sector": null,
-      "industry": "Foreign Large Blend",
       "exchange": "NYSEArca"
      },
      {
@@ -34963,14 +34963,14 @@
       "exchange": "NYSEArca"
      },
      {
-      "ticker": "BKLC",
-      "symbol": "BKLC",
-      "name": "BNY Mellon US Large Cap Core Equity ETF",
+      "ticker": "SCHZ",
+      "symbol": "SCHZ",
+      "name": "Schwab U.S. Aggregate Bond ETF",
       "score": 74.0,
       "label": "Buy",
       "category_score": 100.0,
       "sector": null,
-      "industry": "Large Blend",
+      "industry": "Intermediate Core Bond",
       "exchange": "NYSEArca"
      }
     ]
@@ -35031,7 +35031,7 @@
       "ticker": "CHPY",
       "symbol": "CHPY",
       "name": "YieldMax Semiconductor Portfolio Option Income ETF",
-      "score": 51.0,
+      "score": 50.0,
       "label": "Hold",
       "category_score": 100.0,
       "sector": null,
@@ -35053,23 +35053,12 @@
       "ticker": "FLTW",
       "symbol": "FLTW",
       "name": "Franklin FTSE Taiwan ETF",
-      "score": 68.0,
+      "score": 67.0,
       "label": "Buy",
       "category_score": 99.6,
       "sector": null,
       "industry": "Greater China Region",
       "exchange": "NYSEArca"
-     },
-     {
-      "ticker": "PIT",
-      "symbol": "PIT",
-      "name": "VanEck Commodity Strategy ETF",
-      "score": 68.0,
-      "label": "Buy",
-      "category_score": 99.6,
-      "sector": null,
-      "industry": "Commodities Broad Basket",
-      "exchange": "Cboe US"
      },
      {
       "ticker": "SFLO",
@@ -35097,7 +35086,7 @@
       "ticker": "BNO",
       "symbol": "BNO",
       "name": "United States Brent Oil Fund, LP",
-      "score": 53.0,
+      "score": 52.0,
       "label": "Hold",
       "category_score": 99.6,
       "sector": null,
@@ -35116,17 +35105,6 @@
       "exchange": "NYSE"
      },
      {
-      "ticker": "EMEQ",
-      "symbol": "EMEQ",
-      "name": "Nomura Focused Emerging Markets Equity ETF",
-      "score": 50.0,
-      "label": "Hold",
-      "category_score": 99.6,
-      "sector": null,
-      "industry": "Diversified Emerging Mkts",
-      "exchange": "NasdaqGM"
-     },
-     {
       "ticker": "VLUE",
       "symbol": "VLUE",
       "name": "iShares MSCI USA Value Factor ETF",
@@ -35143,7 +35121,7 @@
       "name": "Freedom 100 Emerging Markets ETF",
       "score": 59.0,
       "label": "Hold",
-      "category_score": 98.4,
+      "category_score": 99.0,
       "sector": null,
       "industry": "Diversified Emerging Mkts",
       "exchange": "Cboe US"
@@ -35182,6 +35160,17 @@
       "exchange": "Cboe US"
      },
      {
+      "ticker": "XLE",
+      "symbol": "XLE",
+      "name": "State Street Energy Select Sector SPDR ETF",
+      "score": 84.0,
+      "label": "Strong Buy",
+      "category_score": 97.7,
+      "sector": null,
+      "industry": "Equity Energy",
+      "exchange": "NYSEArca"
+     },
+     {
       "ticker": "GCOW",
       "symbol": "GCOW",
       "name": "Pacer Global Cash Cows Dividend ETF",
@@ -35202,6 +35191,17 @@
       "sector": null,
       "industry": "Mid-Cap Blend",
       "exchange": "Cboe US"
+     },
+     {
+      "ticker": "PWB",
+      "symbol": "PWB",
+      "name": "Invesco Large Cap Growth ETF",
+      "score": 61.0,
+      "label": "Hold",
+      "category_score": 97.4,
+      "sector": null,
+      "industry": "Large Growth",
+      "exchange": "NYSEArca"
      }
     ]
    },
@@ -35272,7 +35272,7 @@
       "ticker": "NHYB",
       "symbol": "NHYB",
       "name": "Nuveen High Yield Corporate Bond ETF",
-      "score": 74.0,
+      "score": 73.0,
       "label": "Buy",
       "category_score": 100.0,
       "sector": null,
@@ -35368,14 +35368,14 @@
       "exchange": "Cboe US"
      },
      {
-      "ticker": "JEPI",
-      "symbol": "JEPI",
-      "name": "JPMorgan Equity Premium Income ETF",
+      "ticker": "BCI",
+      "symbol": "BCI",
+      "name": "abrdn Bloomberg All Commodity Strategy K-1 Free ETF",
       "score": 65.0,
       "label": "Buy",
       "category_score": 100.0,
       "sector": null,
-      "industry": "Derivative Income",
+      "industry": "Commodities Broad Basket",
       "exchange": "NYSEArca"
      },
      {
@@ -35390,17 +35390,6 @@
       "exchange": "NYSEArca"
      },
      {
-      "ticker": "BCI",
-      "symbol": "BCI",
-      "name": "abrdn Bloomberg All Commodity Strategy K-1 Free ETF",
-      "score": 64.0,
-      "label": "Hold",
-      "category_score": 100.0,
-      "sector": null,
-      "industry": "Commodities Broad Basket",
-      "exchange": "NYSEArca"
-     },
-     {
       "ticker": "HYBL",
       "symbol": "HYBL",
       "name": "State Street Blackstone High Income ETF",
@@ -35410,6 +35399,17 @@
       "sector": null,
       "industry": "High Yield Bond",
       "exchange": "Cboe US"
+     },
+     {
+      "ticker": "JEPI",
+      "symbol": "JEPI",
+      "name": "JPMorgan Equity Premium Income ETF",
+      "score": 64.0,
+      "label": "Hold",
+      "category_score": 100.0,
+      "sector": null,
+      "industry": "Derivative Income",
+      "exchange": "NYSEArca"
      },
      {
       "ticker": "EFAA",
@@ -35598,21 +35598,10 @@
       "exchange": "NYSEArca"
      },
      {
-      "ticker": "SGOV",
-      "symbol": "SGOV",
-      "name": "iShares 0-3 Month Treasury Bond ETF",
-      "score": 71.0,
-      "label": "Buy",
-      "category_score": 99.9,
-      "sector": null,
-      "industry": "Ultrashort Bond",
-      "exchange": "NYSE"
-     },
-     {
       "ticker": "TFLO",
       "symbol": "TFLO",
       "name": "iShares Treasury Floating Rate Bond ETF",
-      "score": 71.0,
+      "score": 72.0,
       "label": "Buy",
       "category_score": 99.9,
       "sector": null,
@@ -35623,12 +35612,23 @@
       "ticker": "MYCH",
       "symbol": "MYCH",
       "name": "State Street My2028 Corporate Bond ETF",
-      "score": 70.0,
+      "score": 71.0,
       "label": "Buy",
       "category_score": 99.9,
       "sector": null,
       "industry": "Target Maturity",
       "exchange": "NasdaqGM"
+     },
+     {
+      "ticker": "SGOV",
+      "symbol": "SGOV",
+      "name": "iShares 0-3 Month Treasury Bond ETF",
+      "score": 71.0,
+      "label": "Buy",
+      "category_score": 99.9,
+      "sector": null,
+      "industry": "Ultrashort Bond",
+      "exchange": "NYSE"
      },
      {
       "ticker": "CLIP",
